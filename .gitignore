@@ -8,3 +8,7 @@ test-results/
 !.env.example
 next-env.d.ts
 lighthouse-results/
+
+# Wrangler local state
+.wrangler/
+.dev.vars

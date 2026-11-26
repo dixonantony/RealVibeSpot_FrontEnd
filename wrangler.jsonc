@@ -1,0 +1,17 @@
+{
+  // Static-assets Worker: serves the Next.js static export in ./out (no server runtime).
+  // Having this file stops `wrangler deploy` from auto-converting the project to OpenNext.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "realvibespot-frontend",
+  "compatibility_date": "2026-11-23",
+  "assets": {
+    "directory": "./out",
+    // Matches next.config.ts `trailingSlash: true` (pages are exported as folder/index.html).
+    "html_handling": "force-trailing-slash",
+    // Serves out/404.html with a 404 status for unknown paths.
+    "not_found_handling": "404-page"
+  },
+  "observability": {
+    "enabled": true
+  }
+}
