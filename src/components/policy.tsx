@@ -8,7 +8,7 @@ export function Policy({id}:{id:keyof typeof policies}){
  {id!=='about'&&<dl className="specs">
   <div><dt>Operator</dt><dd>{operator.name??'Pending owner confirmation'}</dd></div>
   {id==='contact'&&<div><dt>Business address</dt><dd>{operator.address??'Pending owner confirmation'}</dd></div>}
-  <div><dt>Contact</dt><dd>{(id==='privacy'?operator.privacy:id==='removal'?operator.grievance:operator.contact)??'Pending owner confirmation'}</dd></div>
+  <div><dt>Contact</dt><dd>{(()=>{const email=id==='privacy'?operator.privacy:id==='removal'?operator.grievance:operator.contact;return <a href={'mailto:'+email}>{email}</a>})()}</dd></div>
   <div><dt>Effective date</dt><dd>{operator.effective??'Pending legal review'}</dd></div>
   {id==='terms'&&<div><dt>Applicable jurisdiction</dt><dd>{operator.jurisdiction??'Pending legal review'}</dd></div>}
   {id==='privacy'&&<div><dt>Retention and analytics</dt><dd>{operator.retention??'Browser preferences persist until cleared.'} {operator.analytics??'No analytics integration.'}</dd></div>}

@@ -1,3 +1,4 @@
+import latest from './india-phones-latest.json'
 export type PhoneSpec = { label: string; value: string }
 export type PhoneSpecGroup = { name: string; specs: PhoneSpec[] }
 export type PhonePhoto = {
@@ -18,15 +19,19 @@ export type IndiaPhone = {
  indiaUrl: string
  specsUrl: string
  checkedOn: string
+ /** India launch date, YYYY-MM-DD */
+ launched?: string
+ /** Official India starting price in INR, when the manufacturer states one */
+ priceFrom?: number
  keySpecs: PhoneSpec[]
  groups: PhoneSpecGroup[]
 }
 
 const checkedOn = '2026-11-26'
 
-export const indiaPhones: IndiaPhone[] = [
+const curated: IndiaPhone[] = [
  {
-  slug: 'vivo-x500-pro-max', brand: 'vivo', name: 'X500 Pro Max', category: 'Camera flagship',
+  slug: 'vivo-x500-pro-max', brand: 'vivo', name: 'X500 Pro Max', category: 'Camera flagship', launched: '2026-11-26',
   summary: 'A large-screen flagship with a 200 MP telephoto camera and a 7,800 mAh battery.',
   indiaUrl: 'https://www.vivo.com/in/products/x500-pro-max',
   specsUrl: 'https://www.vivo.com/in/products/param/x500-pro-max', checkedOn,
@@ -79,7 +84,7 @@ export const indiaPhones: IndiaPhone[] = [
   ],
  },
  {
-  slug: 'vivo-x500', brand: 'vivo', name: 'X500', category: 'Flagship',
+  slug: 'vivo-x500', brand: 'vivo', name: 'X500', category: 'Flagship', launched: '2026-11-26',
   summary: 'A 6.59-inch flagship with a 144 Hz display and a 7,500 mAh battery.',
   photo: {
    path: '/media/phones/vivo-x500.jpg',
@@ -294,3 +299,5 @@ export const indiaPhones: IndiaPhone[] = [
   ],
  },
 ]
+
+export const indiaPhones: IndiaPhone[] = [...(latest as IndiaPhone[]), ...curated]

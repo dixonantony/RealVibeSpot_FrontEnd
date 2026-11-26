@@ -23,3 +23,12 @@ export function HeaderAdPlaceholder(){
   </div>
  </aside>
 }
+
+export function SideAdPlaceholder({side}:{side:'left'|'right'}){
+ return <aside className={'side-ad-rail side-ad-'+side} aria-label={'Advertisement ('+side+' rail)'}>
+  <span className="header-ad-label">Advertisement</span>
+  <div className="google-ad-placeholder side-ad-slot" data-ad-provider="google-adsense" data-ad-placeholder={'skyscraper-'+side} data-ad-size="160x600">
+   Google AdSense<br/>160 × 600<br/>ad placeholder
+  </div>
+ </aside>
+}

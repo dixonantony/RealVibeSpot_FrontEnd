@@ -6,10 +6,10 @@ import '@fontsource-variable/manrope/wght.css'
 import '@fontsource-variable/source-serif-4/wght.css'
 import './style.css'
 import { Theme } from '../components/preferences'
-import { demo, siteOrigin } from '../lib/config'
+import { demo, operator, siteOrigin } from '../lib/config'
 import { policies } from '../lib/policies'
 import Image from 'next/image'
-import { HeaderAdPlaceholder, PrimaryNavigation } from '../components/primary-navigation'
+import { HeaderAdPlaceholder, PrimaryNavigation, SideAdPlaceholder } from '../components/primary-navigation'
 
 const nav:[string,string][]=[['/','Home'],['/deals/','Deals'],['/mobile/','Mobile'],['/automobiles/','Automobiles'],['/movies/','Movies'],['/news/','News'],['/reviews/','Reviews'],['/compare/','Compare'],['/discover/','Discover']]
 export const metadata:Metadata={
@@ -18,9 +18,13 @@ export const metadata:Metadata={
  metadataBase:siteOrigin, robots:demo?{index:false,follow:false}:undefined,
  manifest:'/manifest.webmanifest', alternates:{types:{'application/rss+xml':'/feed.xml'}},
 }
+function Tagline(){
+ return <span className="brand-tagline"><span>Discover</span><span>Understand</span><span>Decide</span></span>
+}
 function Brand(){
- return <Link className="brand" href="/" aria-label="RealVibeSpot home">
+ return <Link className="brand" href="/">
   <Image src="/brand/approved.png" width={1536} height={1024} alt="RealVibeSpot" unoptimized/>
+  <Tagline/>
  </Link>
 }
 export default function Layout({children}:{children:React.ReactNode}){
@@ -28,7 +32,6 @@ export default function Layout({children}:{children:React.ReactNode}){
  <script dangerouslySetInnerHTML={{__html:"try{document.documentElement.dataset.theme=localStorage.getItem('rvs:theme')||'system'}catch{}"}}/>
  <a className="skip" href="#content">Skip to content</a>
  <header>
-  <div className="topbar wrap"><span>Discover. Understand. Decide.</span>{demo&&<span className="demo">Demonstration edition</span>}</div>
   <div className="masthead"><div className="wrap masthead-inner">
    <Brand/>
    <PrimaryNavigation items={nav}/>
@@ -43,9 +46,13 @@ export default function Layout({children}:{children:React.ReactNode}){
   </div></div>
   <HeaderAdPlaceholder/>
  </header>
- <main className="wrap" id="content">{children}</main>
+ <div className="ad-frame">
+  <SideAdPlaceholder side="left"/>
+  <main className="wrap" id="content">{children}</main>
+  <SideAdPlaceholder side="right"/>
+ </div>
  <footer><div className="wrap footer-grid">
-  <div><Brand/><p>Discover. Understand. Decide.</p><p>© RealVibeSpot</p></div>
+  <div><Brand/><p className="footer-contact">Write to us: <a href={'mailto:'+operator.contact}>{operator.contact}</a></p><p>© RealVibeSpot</p></div>
   <nav aria-label="Explore"><h2>Explore</h2>{[...nav.slice(1),['/guides/','Buying guides'],['/stores/','Stores'],['/videos/','Videos'],['/saved/','Saved items']].map(([to,label])=><Link key={to} href={to}>{label}</Link>)}</nav>
   <nav className="footer-policy" aria-label="About and policies"><h2>About and policies</h2>{Object.entries(policies).map(([key,[label]])=><Link key={key} href={['about','contact'].includes(key)?'/'+key+'/':'/legal/'+key+'/'}>{label}</Link>)}</nav>
  </div></footer>

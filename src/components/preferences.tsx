@@ -53,5 +53,5 @@ export function Library(){
  {(['Bookmarks','Saved products','Wishlist','Recently viewed'] as const).map(group=><section className="shelf" key={group}><h2>{group}</h2>
  {items.some(x=>x.group===group)?<ul className="saved-list">{items.filter(x=>x.group===group).map(item=><li key={item.url}><a href={item.url}>{item.title}</a><button className="control" onClick={()=>write(parse(read()).filter(x=>x.url!==item.url||x.group!==group))} aria-label={'Remove '+item.title}>Remove</button></li>)}</ul>:<p className="muted">No items yet.</p>}
  </section>)}
- <button className="control" onClick={()=>{ try{for(const k of [key,'rvs:theme','rvs:compare'])localStorage.removeItem(k)}catch{} document.documentElement.dataset.theme='system';window.dispatchEvent(new Event(event))}}>Clear local preferences</button></>
+ <button className="control" onClick={()=>{ try{for(const k of [key,'rvs:theme','rvs:compare','rvs:watchlist'])localStorage.removeItem(k)}catch{} document.documentElement.dataset.theme='system';window.dispatchEvent(new Event(event))}}>Clear local preferences</button></>
 }

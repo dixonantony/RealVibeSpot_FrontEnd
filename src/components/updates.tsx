@@ -20,7 +20,7 @@ export function EditorialUpdates({section}:{section:'mobile'}){
 
 export function AutomobileNews(){
  const stories=updates.automobiles.toSorted((a,b)=>b.date.localeCompare(a.date))
- return <AutomobileHub stories={stories}/>
+ return <AutomobileHub stories={stories} upcoming={updates.upcomingVehicles}/>
 }
 
 export function MovieReleases(){
@@ -29,7 +29,11 @@ export function MovieReleases(){
  monday.setUTCDate(monday.getUTCDate()-(monday.getUTCDay()+6)%7)
  const sunday = new Date(monday)
  sunday.setUTCDate(sunday.getUTCDate()+6)
- const start = monday.toISOString().slice(0,10), end = sunday.toISOString().slice(0,10)
- const releases = updates.movies.filter(movie=>movie.date>=start&&movie.date<=end).toSorted((a,b)=>a.date.localeCompare(b.date))
- return <MovieHub releases={releases} weekLabel={formatDate(start)+' – '+formatDate(end)}/>
+ const horizon = new Date(sunday)
+ horizon.setUTCDate(horizon.getUTCDate()+28)
+ const start = monday.toISOString().slice(0,10), end = sunday.toISOString().slice(0,10), last = horizon.toISOString().slice(0,10)
+ const sorted = updates.movies.toSorted((a,b)=>a.date.localeCompare(b.date)||a.title.localeCompare(b.title))
+ const thisWeek = sorted.filter(movie=>movie.date>=start&&movie.date<=end)
+ const comingSoon = sorted.filter(movie=>movie.date>end&&movie.date<=last)
+ return <MovieHub thisWeek={thisWeek} comingSoon={comingSoon} weekLabel={formatDate(start)+' – '+formatDate(end)} today={today}/>
 }

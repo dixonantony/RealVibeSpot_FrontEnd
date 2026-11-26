@@ -1,0 +1,1472 @@
+[
+ {
+  "slug": "dell-xps-13-2026",
+  "category": "Laptops",
+  "brand": "Dell",
+  "name": "XPS 13 (2026)",
+  "launched": "2026-07",
+  "priceInr": 89990,
+  "priceNote": "Dell Store price (8GB/512GB config)",
+  "summary": "A 13.4-inch 2.5K 120Hz touchscreen ultraportable with Intel Core 5 320, Wi-Fi 7 and a 52Wh battery.",
+  "officialUrl": "https://www.dellstore.com/xps-13-laptop-cdx13260cto02mino.html",
+  "specs": [
+   {
+    "label": "Processor",
+    "value": "Intel Core 5 320 (Series 3), 6 cores, up to 4.6GHz"
+   },
+   {
+    "label": "Memory",
+    "value": "8GB LPDDR5x single channel, 7467 MT/s"
+   },
+   {
+    "label": "Storage",
+    "value": "512GB M.2 PCIe NVMe SSD"
+   },
+   {
+    "label": "Display",
+    "value": "13.4-inch 2.5K touch, 30–120Hz, 500 nits"
+   },
+   {
+    "label": "Graphics",
+    "value": "Intel Graphics (integrated)"
+   },
+   {
+    "label": "Battery",
+    "value": "52Wh 3-cell; 65W USB-C GaN adapter"
+   },
+   {
+    "label": "Wireless",
+    "value": "Intel Wi-Fi 7 BE213 2x2, Bluetooth 6.0"
+   },
+   {
+    "label": "OS",
+    "value": "Windows 11 Home Single Language"
+   }
+  ],
+  "strengths": [
+   "Lowest price of the four laptops here",
+   "Touchscreen that can vary between 30Hz and 120Hz",
+   "Wi-Fi 7 and Bluetooth 6.0"
+  ],
+  "considerations": [
+   "This config has 8GB of single-channel memory",
+   "Smallest battery of the four laptops here (52Wh)"
+  ]
+ },
+ {
+  "slug": "apple-macbook-air-13-m5",
+  "category": "Laptops",
+  "brand": "Apple",
+  "name": "MacBook Air 13-inch (M5)",
+  "launched": "2026-03",
+  "priceInr": 119900,
+  "priceNote": "Launch price (16GB/512GB); store prices rose in June 2026",
+  "summary": "A 13.6-inch MacBook with the M5 chip, 16GB memory, 512GB SSD, Wi-Fi 7 and up to 18 hours of video streaming (Apple claim).",
+  "officialUrl": "https://www.apple.com/in/macbook-air/specs/",
+  "specs": [
+   {
+    "label": "Processor",
+    "value": "Apple M5, 10-core CPU, 16-core Neural Engine"
+   },
+   {
+    "label": "Memory",
+    "value": "16GB unified (configurable to 24GB or 32GB)"
+   },
+   {
+    "label": "Storage",
+    "value": "512GB SSD (configurable up to 4TB)"
+   },
+   {
+    "label": "Display",
+    "value": "13.6-inch Liquid Retina IPS, 2560x1664, 500 nits, P3"
+   },
+   {
+    "label": "Graphics",
+    "value": "8-core GPU (10-core option), hardware ray tracing"
+   },
+   {
+    "label": "Battery",
+    "value": "53.8Wh; up to 18 hrs video streaming (Apple claim)"
+   },
+   {
+    "label": "Weight",
+    "value": "1.23 kg"
+   },
+   {
+    "label": "Ports",
+    "value": "2x Thunderbolt 4 (USB-C), MagSafe 3, 3.5mm headphone jack"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 7 (Apple N1), Bluetooth 6"
+   },
+   {
+    "label": "OS",
+    "value": "macOS"
+   }
+  ],
+  "strengths": [
+   "16GB memory and 512GB storage in the base config",
+   "Two Thunderbolt 4 ports plus separate MagSafe charging",
+   "Supports up to two external displays"
+  ],
+  "considerations": [
+   "The June 2026 price rise puts current store prices well above the launch price",
+   "No HDMI or USB-A ports, and the display is not touch-enabled"
+  ],
+  "photo": {
+   "path": "/media/gadgets/apple-macbook-air-13-m5.jpg",
+   "alt": "Apple MacBook Air 13-inch (M5)",
+   "creator": "Kyu3a",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:M5_Macbook_Air_13_Sky_Blue_model.jpg",
+   "licenseName": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ },
+ {
+  "slug": "hp-omnibook-5-14-2026",
+  "category": "Laptops",
+  "brand": "HP",
+  "name": "OmniBook 5 14 (2026)",
+  "launched": "2026-11",
+  "priceInr": 129999,
+  "priceNote": "HP Online Store price (16GB/512GB OLED touch)",
+  "summary": "A 1.16kg 14-inch OLED touch laptop with Intel Core 5 320, 16GB memory, a 60Wh battery and HDMI 2.1.",
+  "officialUrl": "https://www.hp.com/in-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0047tu-e70a9pa-acj",
+  "specs": [
+   {
+    "label": "Processor",
+    "value": "Intel Core 5 320, 6 cores, up to 4.6GHz; NPU 16 TOPS"
+   },
+   {
+    "label": "Memory",
+    "value": "16GB LPDDR5-6400 (onboard)"
+   },
+   {
+    "label": "Storage",
+    "value": "512GB PCIe Gen4 NVMe M.2 SSD"
+   },
+   {
+    "label": "Display",
+    "value": "14-inch 1920x1200 OLED touch, 300 nits, 100% DCI-P3"
+   },
+   {
+    "label": "Graphics",
+    "value": "Intel Graphics (integrated)"
+   },
+   {
+    "label": "Battery",
+    "value": "60Wh; up to 42.5 hrs local video (HP claim); 65W USB-C"
+   },
+   {
+    "label": "Weight",
+    "value": "1.16 kg"
+   },
+   {
+    "label": "Ports",
+    "value": "2x USB-C 10Gbps (PD 3.1, DP 2.1), HDMI 2.1, audio combo"
+   },
+   {
+    "label": "Wireless",
+    "value": "Intel Wi-Fi 6E AX211, Bluetooth 5.3"
+   },
+   {
+    "label": "OS",
+    "value": "Windows 11 Home Single Language"
+   }
+  ],
+  "strengths": [
+   "Lightest laptop here at 1.16kg",
+   "OLED touchscreen with 100% DCI-P3 colour",
+   "Built-in HDMI 2.1 alongside two USB-C ports"
+  ],
+  "considerations": [
+   "300-nit display rating is the lowest of the four",
+   "No USB-A port, and memory is soldered onboard"
+  ]
+ },
+ {
+  "slug": "asus-zenbook-14-ux3480",
+  "category": "Laptops",
+  "brand": "ASUS",
+  "name": "Zenbook 14 (UX3480, Intel)",
+  "launched": "2026-11",
+  "priceInr": 167990,
+  "priceNote": "Launch price (CPU tier not stated)",
+  "summary": "A Ceraluminum-bodied 14-inch laptop with a 3K 120Hz OLED, Intel Core Ultra Series 3, Thunderbolt 4 and a 70Wh battery.",
+  "officialUrl": "https://www.asus.com/in/laptops/for-home/zenbook/asus-zenbook-14-ux3480-intel/techspec/",
+  "specs": [
+   {
+    "label": "Processor",
+    "value": "Intel Core Ultra 5 325 / Ultra 7 355 / Ultra 9 386H; NPU up to 50 TOPS"
+   },
+   {
+    "label": "Memory",
+    "value": "16GB LPDDR5X (onboard)"
+   },
+   {
+    "label": "Storage",
+    "value": "512GB M.2 NVMe PCIe 4.0 SSD"
+   },
+   {
+    "label": "Display",
+    "value": "14-inch 3K OLED, 120Hz, 500 nits (1100 nits HDR peak)"
+   },
+   {
+    "label": "Graphics",
+    "value": "Intel Graphics (integrated)"
+   },
+   {
+    "label": "Battery",
+    "value": "70Wh 4-cell; 68W USB-C adapter"
+   },
+   {
+    "label": "Weight",
+    "value": "1.30 kg"
+   },
+   {
+    "label": "Ports",
+    "value": "Thunderbolt 4, USB-C 10Gbps, USB-A, HDMI 2.1, 3.5mm"
+   },
+   {
+    "label": "Wireless",
+    "value": "Wi-Fi 6E, Bluetooth 5.4"
+   },
+   {
+    "label": "OS",
+    "value": "Windows 11 Home"
+   }
+  ],
+  "strengths": [
+   "Largest battery here at 70Wh",
+   "3K 120Hz OLED rated for 1100 nits HDR peak",
+   "Widest port mix: Thunderbolt 4, USB-A and HDMI 2.1"
+  ],
+  "considerations": [
+   "Highest price of the four",
+   "Heaviest of the four laptops here at 1.30kg"
+  ]
+ },
+ {
+  "slug": "sony-wf-1000xm6",
+  "category": "Wireless earbuds",
+  "brand": "Sony",
+  "name": "WF-1000XM6",
+  "launched": "2026-07-30",
+  "priceInr": 29990,
+  "priceNote": "Launch price",
+  "summary": "Sony's flagship noise-cancelling earbuds with LDAC and LC3, up to 12 hours per charge and Qi wireless case charging.",
+  "officialUrl": "https://www.sony.co.in/headphones/products/wf-1000xm6/spec",
+  "specs": [
+   {
+    "label": "Driver",
+    "value": "8.4 mm"
+   },
+   {
+    "label": "ANC",
+    "value": "Yes, with Ambient Sound mode"
+   },
+   {
+    "label": "Battery (buds)",
+    "value": "Up to 8 h (ANC on), 12 h (ANC off)"
+   },
+   {
+    "label": "Battery (with case)",
+    "value": "Up to 24 h (ANC on), 32 h (ANC off)"
+   },
+   {
+    "label": "Charging",
+    "value": "USB and Qi wireless (case); 5 min gives up to 50 min"
+   },
+   {
+    "label": "Bluetooth",
+    "value": "5.3, multipoint"
+   },
+   {
+    "label": "Codecs",
+    "value": "SBC, AAC, LDAC, LC3"
+   },
+   {
+    "label": "Water resistance",
+    "value": "IPX4"
+   },
+   {
+    "label": "Weight",
+    "value": "About 6.5 g per bud; case about 47 g"
+   }
+  ],
+  "strengths": [
+   "Longest listed single-charge playback here: up to 12 hours with ANC off",
+   "Supports both LDAC and LC3 as well as SBC and AAC",
+   "Case charges wirelessly on Qi pads"
+  ],
+  "considerations": [
+   "The most expensive pick in this group",
+   "IPX4 is lower than the others' ratings, and there is no dust rating"
+  ]
+ },
+ {
+  "slug": "apple-airpods-pro-3",
+  "category": "Wireless earbuds",
+  "brand": "Apple",
+  "name": "AirPods Pro 3",
+  "launched": "2025-09-09",
+  "priceInr": 27900,
+  "priceNote": "Current Apple Store price",
+  "summary": "Apple's H2-powered ANC earbuds with a heart-rate sensor, IP57 buds and case, and a MagSafe/Qi USB-C case.",
+  "officialUrl": "https://www.apple.com/in/airpods-pro/specs/",
+  "specs": [
+   {
+    "label": "Driver",
+    "value": "Custom high-excursion Apple driver"
+   },
+   {
+    "label": "ANC",
+    "value": "Yes, Adaptive Audio and Transparency mode"
+   },
+   {
+    "label": "Battery (buds)",
+    "value": "Up to 8 h (ANC on)"
+   },
+   {
+    "label": "Battery (with case)",
+    "value": "Up to 24 h (ANC on)"
+   },
+   {
+    "label": "Charging",
+    "value": "USB-C, MagSafe, Qi and Apple Watch charger"
+   },
+   {
+    "label": "Bluetooth",
+    "value": "5.3"
+   },
+   {
+    "label": "Chip",
+    "value": "Apple H2; case has U2 Ultra Wideband chip"
+   },
+   {
+    "label": "Water resistance",
+    "value": "IP57 (buds and case)"
+   },
+   {
+    "label": "Weight",
+    "value": "5.55 g per bud; case 43.99 g"
+   }
+  ],
+  "strengths": [
+   "Buds and case are both rated IP57",
+   "Heart-rate sensor built in for workouts",
+   "Case works with MagSafe, Qi and Apple Watch chargers, and has a Find My speaker"
+  ],
+  "considerations": [
+   "Apple's spec page lists no codecs, unlike the other three",
+   "USB-C cable is not included in the box"
+  ],
+  "photo": {
+   "path": "/media/gadgets/apple-airpods-pro-3.jpg",
+   "alt": "Apple AirPods Pro 3",
+   "creator": "Burkhard Mücke",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:AirPods_Pro_3_in_wei%C3%9F.jpg",
+   "licenseName": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ },
+ {
+  "slug": "samsung-galaxy-buds4",
+  "category": "Wireless earbuds",
+  "brand": "Samsung",
+  "name": "Galaxy Buds4",
+  "launched": "2026-02-25",
+  "priceInr": 16999,
+  "priceNote": "Launch price (MRP ₹22,999)",
+  "summary": "Samsung's mid-range Buds4 with adaptive ANC, 24-bit/96 kHz Samsung Seamless Codec, Bluetooth 6.1, IP54 and up to 30 hours with the case.",
+  "officialUrl": "https://www.samsung.com/in/audio-sound/galaxy-buds/galaxy-buds4-black-sm-r540nzkainu/",
+  "specs": [
+   {
+    "label": "Driver",
+    "value": "1-way speaker"
+   },
+   {
+    "label": "ANC",
+    "value": "Yes, Adaptive ANC"
+   },
+   {
+    "label": "Battery (buds)",
+    "value": "Up to 5 h (ANC on), 6 h (ANC off)"
+   },
+   {
+    "label": "Battery (with case)",
+    "value": "Up to 24 h (ANC on), 30 h (ANC off)"
+   },
+   {
+    "label": "Charging",
+    "value": "Wireless-charging case (pad sold separately)"
+   },
+   {
+    "label": "Bluetooth",
+    "value": "6.1, LE Audio, Auto Switch"
+   },
+   {
+    "label": "Codecs",
+    "value": "Samsung Seamless Codec, up to 24-bit/96 kHz"
+   },
+   {
+    "label": "Water resistance",
+    "value": "IP54"
+   },
+   {
+    "label": "Weight",
+    "value": "4.6 g per bud; case 45.1 g"
+   }
+  ],
+  "strengths": [
+   "Newest Bluetooth version listed here (6.1), with LE Audio",
+   "Case charges wirelessly",
+   "Light at 4.6 g per bud"
+  ],
+  "considerations": [
+   "24-bit/96 kHz playback relies on Samsung's own codec on Galaxy phones",
+   "Shortest listed per-charge playback in this group: 5 hours with ANC on"
+  ],
+  "photo": {
+   "path": "/media/gadgets/samsung-galaxy-buds4.jpg",
+   "alt": "Samsung Galaxy Buds4",
+   "creator": "Striker9498",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260227_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_%EB%B2%84%EC%A6%884.jpg",
+   "licenseName": "CC0 1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+ },
+ {
+  "slug": "oneplus-nord-buds-4-pro",
+  "category": "Wireless earbuds",
+  "brand": "OnePlus",
+  "name": "Nord Buds 4 Pro",
+  "launched": "2026-03-19",
+  "priceInr": 3999,
+  "priceNote": "Launch price",
+  "summary": "Budget OnePlus earbuds with 12 mm drivers, up to 55 dB ANC, LHDC 5.0, Bluetooth 6.0 and up to 54 hours of playback with the case.",
+  "officialUrl": "https://www.oneplus.in/oneplus-nord-buds-4-pro/specs",
+  "specs": [
+   {
+    "label": "Driver",
+    "value": "12 mm dynamic"
+   },
+   {
+    "label": "ANC",
+    "value": "Real-time ANC, up to 55 dB (OnePlus lab figure)"
+   },
+   {
+    "label": "Battery (buds)",
+    "value": "Up to 13 h (AAC, ANC off)"
+   },
+   {
+    "label": "Battery (with case)",
+    "value": "Up to 54 h (AAC, ANC off)"
+   },
+   {
+    "label": "Charging",
+    "value": "USB-C wired; case full in about 90 min"
+   },
+   {
+    "label": "Bluetooth",
+    "value": "6.0, dual-device connection"
+   },
+   {
+    "label": "Codecs",
+    "value": "LHDC 5.0, AAC, SBC"
+   },
+   {
+    "label": "Water resistance",
+    "value": "IP55 (earbuds only)"
+   },
+   {
+    "label": "Weight",
+    "value": "4.4 g per bud; case 34.2 g"
+   }
+  ],
+  "strengths": [
+   "Far cheaper than the others",
+   "Highest listed total battery: up to 54 hours with the case (ANC off)",
+   "Lightest buds and case in this group"
+  ],
+  "considerations": [
+   "No wireless charging; the case charges by USB-C cable only",
+   "The case has no water or dust rating; IP55 covers the earbuds only"
+  ]
+ },
+ {
+  "slug": "sony-wh-1000xm6",
+  "category": "Over-ear headphones",
+  "brand": "Sony",
+  "name": "WH-1000XM6",
+  "launched": "2025-09-29",
+  "priceInr": 39990,
+  "priceNote": "Launch price",
+  "summary": "Sony's flagship noise-cancelling headphones with LDAC and LC3, multipoint and up to 30 hours of playback with ANC on.",
+  "officialUrl": "https://helpguide.sony.net/mdr/2984/v1/en/contents/TP1001863304.html",
+  "sourceName": "Sony help guide",
+  "specs": [
+   {
+    "label": "Noise cancelling",
+    "value": "Yes, automatic optimisation for wearer and environment"
+   },
+   {
+    "label": "Battery (ANC on)",
+    "value": "Up to 30 h (AAC), 26 h (LDAC)"
+   },
+   {
+    "label": "Battery (ANC off)",
+    "value": "Up to 40 h (AAC), 36 h (LDAC)"
+   },
+   {
+    "label": "Fast charge",
+    "value": "3 min for about 3 h (USB PD adaptor)"
+   },
+   {
+    "label": "Bluetooth",
+    "value": "5.3, multipoint, LE Audio"
+   },
+   {
+    "label": "Codecs",
+    "value": "SBC, AAC, LDAC, LC3"
+   },
+   {
+    "label": "Wired listening",
+    "value": "Yes, supplied headphone cable"
+   },
+   {
+    "label": "Weight",
+    "value": "About 254 g"
+   }
+  ],
+  "strengths": [
+   "Lightest of this group at about 254 g",
+   "Widest codec list, including LDAC and LC3",
+   "Supplied cable allows wired listening"
+  ],
+  "considerations": [
+   "Second most expensive model here",
+   "Rated battery life is lower than the Nothing and CMF models"
+  ]
+ },
+ {
+  "slug": "nothing-headphone-1",
+  "category": "Over-ear headphones",
+  "brand": "Nothing",
+  "name": "Headphone (1)",
+  "launched": "2025-07-01",
+  "priceInr": 21999,
+  "priceNote": "Launch price",
+  "summary": "Nothing's first over-ear headphones with adaptive ANC up to 42 dB, LDAC, KEF tuning and up to 80 hours of playback with ANC off.",
+  "officialUrl": "https://in.nothing.tech/products/headphone-1",
+  "specs": [
+   {
+    "label": "Driver",
+    "value": "40 mm dynamic, 16 Ω"
+   },
+   {
+    "label": "Noise cancelling",
+    "value": "Real-time adaptive ANC, up to 42 dB"
+   },
+   {
+    "label": "Battery (ANC on)",
+    "value": "Up to 35 h (AAC), 30 h (LDAC)"
+   },
+   {
+    "label": "Battery (ANC off)",
+    "value": "Up to 80 h (AAC), 54 h (LDAC)"
+   },
+   {
+    "label": "Fast charge",
+    "value": "5 min for 2.4 h (ANC on) or 5 h (ANC off)"
+   },
+   {
+    "label": "Bluetooth",
+    "value": "5.3, dual connection"
+   },
+   {
+    "label": "Codecs",
+    "value": "AAC, SBC, LDAC"
+   },
+   {
+    "label": "Wired listening",
+    "value": "Yes, 3.5 mm cable in box"
+   },
+   {
+    "label": "Water resistance",
+    "value": "IP52"
+   },
+   {
+    "label": "Weight",
+    "value": "329 g"
+   }
+  ],
+  "strengths": [
+   "Highest rated ANC depth in this group at up to 42 dB",
+   "Up to 80 h of playback with ANC off",
+   "Rated IP52 and comes with a 3.5 mm cable"
+  ],
+  "considerations": [
+   "Heaviest model here at 329 g",
+   "Uses Bluetooth 5.3, while the cheaper CMF Headphone Pro has 5.4"
+  ]
+ },
+ {
+  "slug": "cmf-headphone-pro",
+  "category": "Over-ear headphones",
+  "brand": "CMF by Nothing",
+  "name": "Headphone Pro",
+  "launched": "2026-01-13",
+  "priceInr": 7999,
+  "priceNote": "Launch price",
+  "summary": "Budget over-ear headphones with hybrid ANC up to 40 dB, LDAC, swappable ear cushions and up to 100 hours of playback with ANC off.",
+  "officialUrl": "https://in.nothing.tech/products/cmf-headphone-pro",
+  "specs": [
+   {
+    "label": "Driver",
+    "value": "40 mm, PEN+PU dome"
+   },
+   {
+    "label": "Noise cancelling",
+    "value": "Hybrid ANC, up to 40 dB"
+   },
+   {
+    "label": "Battery (ANC on)",
+    "value": "Up to 50 h (AAC), 38 h (LDAC)"
+   },
+   {
+    "label": "Battery (ANC off)",
+    "value": "Up to 100 h (AAC), 70 h (LDAC)"
+   },
+   {
+    "label": "Fast charge",
+    "value": "5 min for 4 h (ANC on) or 8 h (ANC off)"
+   },
+   {
+    "label": "Bluetooth",
+    "value": "5.4, dual connection"
+   },
+   {
+    "label": "Codecs",
+    "value": "AAC, SBC, LDAC"
+   },
+   {
+    "label": "Wired listening",
+    "value": "Yes, 3.5 mm cable in box"
+   },
+   {
+    "label": "Water resistance",
+    "value": "IPX2"
+   },
+   {
+    "label": "Weight",
+    "value": "283 g"
+   }
+  ],
+  "strengths": [
+   "Lowest price in this group, yet it has ANC and LDAC",
+   "Longest rated battery life here, up to 100 h with ANC off",
+   "Interchangeable ear cushions and a 3.5 mm cable in the box"
+  ],
+  "considerations": [
+   "IPX2 is the lowest water-resistance rating in this group",
+   "ANC depth is rated up to 40 dB, below Nothing Headphone (1)'s 42 dB"
+  ]
+ },
+ {
+  "slug": "beats-360",
+  "category": "Over-ear headphones",
+  "brand": "Beats",
+  "name": "Beats 360",
+  "launched": "2026-09-22",
+  "priceInr": 42900,
+  "priceNote": "Launch price",
+  "summary": "Beats' flagship over-ear headphones with adaptive ANC, swappable cushions, IPX4 rating and up to 32 hours of battery.",
+  "officialUrl": "https://www.beatsbydre.com/in/headphones/beats-360",
+  "specs": [
+   {
+    "label": "Driver",
+    "value": "Custom dual-magnet dynamic driver"
+   },
+   {
+    "label": "Noise cancelling",
+    "value": "Adaptive ANC, 8 ANC microphones"
+   },
+   {
+    "label": "Battery (ANC on)",
+    "value": "Up to 32 h"
+   },
+   {
+    "label": "Fast charge",
+    "value": "5 min for up to 1 h (Fast Fuel)"
+   },
+   {
+    "label": "Bluetooth",
+    "value": "5.3"
+   },
+   {
+    "label": "Water resistance",
+    "value": "IPX4"
+   },
+   {
+    "label": "Weight",
+    "value": "294.5 g"
+   }
+  ],
+  "strengths": [
+   "IPX4 is the highest water-resistance rating in this group",
+   "Ear and headband cushions can be swapped",
+   "Spatial audio with head tracking and Apple and Android pairing features"
+  ],
+  "considerations": [
+   "Most expensive model in this group",
+   "No USB-C cable or power adapter in the box, and the 32 h battery is the shortest here"
+  ],
+  "photo": {
+   "path": "/media/gadgets/beats-360.jpg",
+   "alt": "Beats Beats 360",
+   "creator": "Kyu3a",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beats_360_-_1.jpg",
+   "licenseName": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ },
+ {
+  "slug": "apple-watch-series-12",
+  "category": "Smartwatches",
+  "brand": "Apple",
+  "name": "Watch Series 12",
+  "launched": "2026-09",
+  "priceInr": 56900,
+  "priceNote": "Apple Store starting price (42 mm GPS)",
+  "summary": "Apple's 2026 mainstream watch with a 2,000-nit always-on OLED, S11 chip, ECG and temperature sensing, and an optional 5G model.",
+  "officialUrl": "https://www.apple.com/in/apple-watch-series-12/specs/",
+  "specs": [
+   {
+    "label": "Display",
+    "value": "Always-On LTPO3 OLED, up to 2,000 nits"
+   },
+   {
+    "label": "Case size",
+    "value": "42 mm or 46 mm, 9.7 mm thick"
+   },
+   {
+    "label": "Weight",
+    "value": "From 32.2 g (42 mm aluminium GPS)"
+   },
+   {
+    "label": "Battery life",
+    "value": "Up to 24 h; up to 38 h Low Power Mode"
+   },
+   {
+    "label": "GPS",
+    "value": "Precision L1 GPS"
+   },
+   {
+    "label": "Health sensors",
+    "value": "ECG, optical heart, blood oxygen, temperature; depth gauge"
+   },
+   {
+    "label": "Water/dust resistance",
+    "value": "50 m, IP6X"
+   },
+   {
+    "label": "Connectivity",
+    "value": "Bluetooth 5.3, Wi-Fi 4, UWB; optional 5G RedCap/LTE"
+   },
+   {
+    "label": "Storage",
+    "value": "64GB"
+   },
+   {
+    "label": "Compatibility",
+    "value": "iPhone 11 or later with iOS 27 or later"
+   }
+  ],
+  "strengths": [
+   "2,000-nit peak brightness, double the SE 3's 1,000 nits",
+   "Has ECG, blood oxygen and temperature sensors, with 64GB of storage",
+   "Comes in two sizes and three case materials, with an optional 5G model"
+  ],
+  "considerations": [
+   "Rated battery life is up to 24 hours, so it will need charging every day",
+   "Works only with an iPhone, and it has the highest price in this group"
+  ],
+  "photo": {
+   "path": "/media/gadgets/apple-watch-series-12.jpg",
+   "alt": "Apple Watch Series 12",
+   "creator": "Piperpet",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:AppleWatchSeries12.jpg",
+   "licenseName": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ },
+ {
+  "slug": "samsung-galaxy-watch9",
+  "category": "Smartwatches",
+  "brand": "Samsung",
+  "name": "Galaxy Watch9",
+  "launched": "2026-07-22",
+  "priceInr": 37999,
+  "priceNote": "Samsung store starting price (40 mm Bluetooth)",
+  "summary": "Samsung's 2026 Wear OS watch with a 3,000-nit Super AMOLED, dual-frequency GPS and a BIA body-composition sensor.",
+  "officialUrl": "https://www.samsung.com/in/watches/galaxy-watch/galaxy-watch9-40mm-graphite-bluetooth-sm-l340nzkains/",
+  "specs": [
+   {
+    "label": "Display",
+    "value": "Super AMOLED, 438x438, up to 3,000 nits, sapphire crystal"
+   },
+   {
+    "label": "Case size",
+    "value": "40 mm or 44 mm, 8.6 mm thick"
+   },
+   {
+    "label": "Weight",
+    "value": "31.5 g (40 mm)"
+   },
+   {
+    "label": "Battery life",
+    "value": "Up to 30 h AOD on / 40 h AOD off (40 mm)"
+   },
+   {
+    "label": "GPS",
+    "value": "L1 + L5 dual-frequency"
+   },
+   {
+    "label": "Health sensors",
+    "value": "Optical heart, electrical heart, BIA, temperature"
+   },
+   {
+    "label": "Water/dust resistance",
+    "value": "5ATM + IP68, MIL-STD-810H"
+   },
+   {
+    "label": "Connectivity",
+    "value": "Bluetooth 6.0, Wi-Fi 2.4/5 GHz, NFC; LTE variants"
+   },
+   {
+    "label": "Storage",
+    "value": "2GB RAM / 32GB"
+   },
+   {
+    "label": "Compatibility",
+    "value": "Wear OS; security updates until July 2031"
+   }
+  ],
+  "strengths": [
+   "Dual-frequency L1 + L5 GPS and a 3,000-nit sapphire display",
+   "Has a BIA body-composition sensor and is MIL-STD-810H certified",
+   "Samsung lists security updates until July 2031"
+  ],
+  "considerations": [
+   "Rated 30 to 40 hours per charge, far less than the multi-week Bip Max",
+   "Some features need a Galaxy phone"
+  ],
+  "photo": {
+   "path": "/media/gadgets/samsung-galaxy-watch9.jpg",
+   "alt": "Samsung Galaxy Watch9",
+   "creator": "Kyu3a",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galaxy_Watch9_40mm.jpg",
+   "licenseName": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+ },
+ {
+  "slug": "apple-watch-se-3",
+  "category": "Smartwatches",
+  "brand": "Apple",
+  "name": "Watch SE 3",
+  "launched": "2025-09",
+  "priceInr": 29900,
+  "priceNote": "Current Apple Store starting price (40 mm GPS)",
+  "summary": "Apple's entry watch with an always-on OLED, S10 chip, temperature sensor, sleep apnoea notifications and an optional 5G model.",
+  "officialUrl": "https://www.apple.com/in/apple-watch-se-3/specs/",
+  "specs": [
+   {
+    "label": "Display",
+    "value": "Always-On LTPO OLED, up to 1,000 nits"
+   },
+   {
+    "label": "Case size",
+    "value": "40 mm or 44 mm aluminium, 10.7 mm thick"
+   },
+   {
+    "label": "Weight",
+    "value": "From 26.3 g (40 mm GPS)"
+   },
+   {
+    "label": "Battery life",
+    "value": "Up to 18 h; up to 32 h Low Power Mode"
+   },
+   {
+    "label": "GPS",
+    "value": "L1 GPS"
+   },
+   {
+    "label": "Health sensors",
+    "value": "Optical heart, temperature; compass, altimeter"
+   },
+   {
+    "label": "Water/dust resistance",
+    "value": "50 m (swimproof)"
+   },
+   {
+    "label": "Connectivity",
+    "value": "Bluetooth 5.3, Wi-Fi 4; optional 5G RedCap/LTE"
+   },
+   {
+    "label": "Storage",
+    "value": "64GB"
+   },
+   {
+    "label": "Compatibility",
+    "value": "iPhone 11 or later with iOS 27 or later"
+   }
+  ],
+  "strengths": [
+   "Costs ₹27,000 less than Series 12, with the same 64GB storage and a cellular option",
+   "Has an always-on display, temperature sensor and sleep apnoea notifications",
+   "At 26.3 g, the 40 mm model is the lightest watch in this group"
+  ],
+  "considerations": [
+   "No ECG or blood oxygen sensor, and 1,000-nit peak brightness",
+   "Rated up to 18 hours, the shortest battery life here, and it needs an iPhone"
+  ]
+ },
+ {
+  "slug": "amazfit-bip-max",
+  "category": "Smartwatches",
+  "brand": "Amazfit",
+  "name": "Bip Max",
+  "launched": "2026-06-10",
+  "priceInr": 10999,
+  "priceNote": "Launch price",
+  "summary": "Budget large-screen watch with a 2.07-inch 3,000-nit AMOLED, built-in GPS, 4GB storage and up to 20 days of rated battery life.",
+  "officialUrl": "https://in.amazfit.com/products/bip-max",
+  "specs": [
+   {
+    "label": "Display",
+    "value": "2.07-inch AMOLED, 432x514, up to 3,000 nits"
+   },
+   {
+    "label": "Case size",
+    "value": "Aluminium alloy frame"
+   },
+   {
+    "label": "Battery life",
+    "value": "Up to 20 days typical, 40 h continuous GPS"
+   },
+   {
+    "label": "GPS",
+    "value": "Built-in GPS (GPS, GLONASS, Galileo, QZSS)"
+   },
+   {
+    "label": "Health sensors",
+    "value": "PPG heart rate, SpO2, stress"
+   },
+   {
+    "label": "Water/dust resistance",
+    "value": "5ATM"
+   },
+   {
+    "label": "Connectivity",
+    "value": "Bluetooth 5.3; Bluetooth calling"
+   },
+   {
+    "label": "Storage",
+    "value": "4GB (offline music and maps)"
+   },
+   {
+    "label": "Compatibility",
+    "value": "Zepp OS; Android 7.0+ / iOS 15+"
+   }
+  ],
+  "strengths": [
+   "The lowest price in this group, and it has built-in GPS",
+   "Rated for up to 20 days of typical use",
+   "Large 2.07-inch, 3,000-nit AMOLED screen and Bluetooth calling"
+  ],
+  "considerations": [
+   "No ECG, temperature or cellular option is listed",
+   "4GB of storage is much less than the 32 to 64GB on the other watches"
+  ]
+ },
+ {
+  "slug": "apple-ipad-air-11-m4",
+  "category": "Tablets",
+  "brand": "Apple",
+  "name": "iPad Air 11-inch (M4)",
+  "launched": "2026-03-02",
+  "priceInr": 64900,
+  "priceNote": "Launch price (Wi-Fi, 128GB); prices rose in June 2026",
+  "summary": "Apple's mid-range 11-inch iPad with the M4 chip, 12GB memory, Wi-Fi 7 and Apple Pencil Pro support.",
+  "officialUrl": "https://www.apple.com/in/ipad-air/specs/",
+  "specs": [
+   {
+    "label": "Display",
+    "value": "11-inch Liquid Retina IPS, 2360x1640, 500 nits"
+   },
+   {
+    "label": "Processor",
+    "value": "Apple M4 (8-core CPU, 9-core GPU)"
+   },
+   {
+    "label": "Memory",
+    "value": "12GB unified memory"
+   },
+   {
+    "label": "Storage",
+    "value": "128GB / 256GB / 512GB / 1TB"
+   },
+   {
+    "label": "Battery",
+    "value": "28.93 Wh; up to 10 hours web/video"
+   },
+   {
+    "label": "Charging",
+    "value": "USB-C; 20W adapter in the box"
+   },
+   {
+    "label": "Stylus support",
+    "value": "Apple Pencil Pro, Apple Pencil (USB-C)"
+   },
+   {
+    "label": "Weight",
+    "value": "464 g (Wi-Fi)"
+   },
+   {
+    "label": "OS",
+    "value": "iPadOS"
+   }
+  ],
+  "strengths": [
+   "M4 chip with 12GB unified memory",
+   "Wi-Fi 7 and Bluetooth 6 listed",
+   "Storage configurable up to 1TB"
+  ],
+  "considerations": [
+   "IPS LCD rated at 500 nits, lower than the Android rivals here",
+   "The base model has 128GB of storage, and prices went up after launch"
+  ],
+  "photo": {
+   "path": "/media/gadgets/apple-ipad-air-11-m4.jpg",
+   "alt": "Apple iPad Air 11-inch (M4)",
+   "creator": "Wncallmethat",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:IPad_Air_8th_2026.jpg",
+   "licenseName": "CC0 1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+ },
+ {
+  "slug": "samsung-galaxy-tab-s12-plus",
+  "category": "Tablets",
+  "brand": "Samsung",
+  "name": "Galaxy Tab S12+",
+  "launched": "2026-10-01",
+  "priceInr": 129999,
+  "priceNote": "Samsung store launch price (Wi-Fi, 12GB/256GB)",
+  "summary": "Samsung's 12.6-inch AMOLED tablet with Dimensity 9500, a 10,600mAh battery, IP68 and an S Pen in the box.",
+  "officialUrl": "https://www.samsung.com/in/tablets/galaxy-tab-s12/buy/",
+  "specs": [
+   {
+    "label": "Display",
+    "value": "12.6-inch Dynamic AMOLED 2X, up to 1600 nits peak"
+   },
+   {
+    "label": "Processor",
+    "value": "MediaTek Dimensity 9500 (3 nm)"
+   },
+   {
+    "label": "Memory",
+    "value": "12GB"
+   },
+   {
+    "label": "Storage",
+    "value": "256GB / 512GB; microSD up to 2TB"
+   },
+   {
+    "label": "Battery",
+    "value": "10,600 mAh; up to 21 hours video"
+   },
+   {
+    "label": "Charging",
+    "value": "USB-C; charger not included"
+   },
+   {
+    "label": "Stylus support",
+    "value": "S Pen included in box"
+   },
+   {
+    "label": "Weight",
+    "value": "553 g (Wi-Fi)"
+   },
+   {
+    "label": "Durability",
+    "value": "IP68 water and dust resistance"
+   }
+  ],
+  "strengths": [
+   "S Pen included in the box",
+   "IP68 rating and a thin body",
+   "microSD expansion up to 2TB"
+  ],
+  "considerations": [
+   "Most expensive tablet in this group",
+   "No charger in the box"
+  ]
+ },
+ {
+  "slug": "oneplus-pad-4",
+  "category": "Tablets",
+  "brand": "OnePlus",
+  "name": "Pad 4",
+  "launched": "2026-04-30",
+  "priceInr": 59999,
+  "priceNote": "Launch price (starting variant); raised up to ₹4,000 from Sep 2026",
+  "summary": "A 13.2-inch 144Hz tablet with Snapdragon 8 Elite Gen 5, a 13,380mAh battery and 80W charging.",
+  "officialUrl": "https://www.oneplus.in/pad-4/specs",
+  "specs": [
+   {
+    "label": "Display",
+    "value": "13.2-inch LCD, 3392x2400, up to 144Hz, 700 nits"
+   },
+   {
+    "label": "Processor",
+    "value": "Snapdragon 8 Elite Gen 5"
+   },
+   {
+    "label": "Memory",
+    "value": "8GB / 12GB LPDDR5X"
+   },
+   {
+    "label": "Storage",
+    "value": "256GB / 512GB UFS 4.1"
+   },
+   {
+    "label": "Battery",
+    "value": "13,380 mAh (typical)"
+   },
+   {
+    "label": "Charging",
+    "value": "Up to 80W SUPERVOOC; adapter in the box"
+   },
+   {
+    "label": "Weight",
+    "value": "672 g"
+   },
+   {
+    "label": "OS",
+    "value": "OxygenOS 16.0"
+   }
+  ],
+  "strengths": [
+   "Snapdragon 8 Elite Gen 5 with LPDDR5X and UFS 4.1",
+   "Largest battery here, with 80W charging",
+   "13.2-inch display with up to 144Hz refresh"
+  ],
+  "considerations": [
+   "At 672 g it is the heaviest tablet in this group",
+   "The spec page lists no stylus support or storage expansion"
+  ]
+ },
+ {
+  "slug": "redmi-pad-2",
+  "category": "Tablets",
+  "brand": "Xiaomi",
+  "name": "Redmi Pad 2",
+  "launched": "2025-06-18",
+  "priceInr": 13999,
+  "priceNote": "Launch starting price; prices rose in 2026",
+  "summary": "A budget 11-inch 2.5K 90Hz tablet with Helio G100-Ultra, a 9,000mAh battery, microSD slot and optional 4G.",
+  "officialUrl": "https://www.mi.com/in/product/redmi-pad-2/specs/",
+  "specs": [
+   {
+    "label": "Display",
+    "value": "11-inch 2.5K IPS, 2560x1600, up to 90Hz, 500 nits"
+   },
+   {
+    "label": "Processor",
+    "value": "MediaTek Helio G100-Ultra (6 nm)"
+   },
+   {
+    "label": "Memory",
+    "value": "4GB / 6GB / 8GB LPDDR4X"
+   },
+   {
+    "label": "Storage",
+    "value": "128GB / 256GB UFS 2.2; expandable up to 2TB"
+   },
+   {
+    "label": "Battery",
+    "value": "9,000 mAh (typical)"
+   },
+   {
+    "label": "Charging",
+    "value": "18W fast charging; 15W charger in the box"
+   },
+   {
+    "label": "Stylus support",
+    "value": "Redmi Smart Pen (sold separately)"
+   },
+   {
+    "label": "Weight",
+    "value": "510 g / 519 g"
+   },
+   {
+    "label": "OS",
+    "value": "Xiaomi HyperOS 2 (Android 15)"
+   }
+  ],
+  "strengths": [
+   "Lowest price in this group",
+   "microSD expansion and a 3.5 mm headphone jack",
+   "4G cellular variant available"
+  ],
+  "considerations": [
+   "Entry-level chip with LPDDR4X memory and UFS 2.2 storage",
+   "18W charging for a 9,000 mAh battery"
+  ]
+ },
+ {
+  "slug": "xiaomi-tv-fx-mini-led-55",
+  "category": "Smart TVs",
+  "brand": "Xiaomi",
+  "name": "TV FX Mini LED 55 (2026)",
+  "launched": "2026-06-04",
+  "priceInr": 44999,
+  "priceNote": "Launch price",
+  "summary": "A budget 55-inch 4K QD Mini-LED TV running Fire TV, with HDR10+, Dolby Audio/DTS:X and a 120Hz DLG mode.",
+  "officialUrl": "https://www.mi.com/in/product/xiaomi-tv-fx-mini-led-series/specs/",
+  "specs": [
+   {
+    "label": "Screen size",
+    "value": "55 inch"
+   },
+   {
+    "label": "Panel",
+    "value": "QD Mini-LED"
+   },
+   {
+    "label": "Resolution",
+    "value": "4K (3840 x 2160)"
+   },
+   {
+    "label": "Refresh rate",
+    "value": "60Hz (DLG 120Hz)"
+   },
+   {
+    "label": "HDR formats",
+    "value": "HDR10+, Filmmaker Mode"
+   },
+   {
+    "label": "Audio output",
+    "value": "20W, Dolby Audio, DTS:X"
+   },
+   {
+    "label": "Smart platform",
+    "value": "Fire TV built-in, Alexa"
+   },
+   {
+    "label": "HDMI ports",
+    "value": "3 (1 with eARC)"
+   },
+   {
+    "label": "Processor",
+    "value": "Quad-core A55, 2GB RAM / 32GB storage"
+   }
+  ],
+  "strengths": [
+   "Lowest price in this group for a 55-inch 4K Mini-LED panel",
+   "Supports HDR10+ and Filmmaker Mode",
+   "eARC, ALLM and AirPlay 2 listed"
+  ],
+  "considerations": [
+   "Native refresh is 60Hz; 120Hz comes only through DLG",
+   "20W audio is the lowest output listed here"
+  ]
+ },
+ {
+  "slug": "samsung-m80h-55-mini-led",
+  "category": "Smart TVs",
+  "brand": "Samsung",
+  "name": "55\" M80H 4K Mini LED",
+  "launched": "2026-05",
+  "priceInr": 79900,
+  "priceNote": "Samsung store listed price",
+  "summary": "A mid-range 55-inch 4K Mini LED TV with 144Hz VRR, NQ4 AI Gen2 processor, HDR10+ and Tizen.",
+  "officialUrl": "https://www.samsung.com/in/tvs/mini-led-tv/m80h-55-inch-4k-smart-tv-ua55m80haulxl/",
+  "specs": [
+   {
+    "label": "Screen size",
+    "value": "55 inch"
+   },
+   {
+    "label": "Panel",
+    "value": "Mini LED"
+   },
+   {
+    "label": "Resolution",
+    "value": "3840 x 2160"
+   },
+   {
+    "label": "Refresh rate",
+    "value": "144Hz (VRR support)"
+   },
+   {
+    "label": "HDR formats",
+    "value": "HDR10+, Mini LED HDR"
+   },
+   {
+    "label": "Audio output",
+    "value": "30W, 2ch, OTS Lite"
+   },
+   {
+    "label": "Smart platform",
+    "value": "Tizen (Bixby, Alexa, AirPlay)"
+   },
+   {
+    "label": "HDMI ports",
+    "value": "3 (eARC)"
+   },
+   {
+    "label": "Processor",
+    "value": "NQ4 AI Gen2"
+   },
+   {
+    "label": "Gaming",
+    "value": "ALLM, VRR, FreeSync Premium, HGiG"
+   }
+  ],
+  "strengths": [
+   "144Hz refresh rate with VRR and FreeSync Premium",
+   "Object Tracking Sound Lite is listed",
+   "Mid-tier price for a 55-inch Mini LED panel"
+  ],
+  "considerations": [
+   "No Dolby Vision in the listed HDR formats",
+   "Only 3 HDMI ports and 1 USB-A port"
+  ]
+ },
+ {
+  "slug": "lg-oled-evo-c6-55",
+  "category": "Smart TVs",
+  "brand": "LG",
+  "name": "OLED evo C6 55\"",
+  "launched": "2026-08",
+  "priceInr": 219990,
+  "priceNote": "LG store MRP",
+  "summary": "A 55-inch 4K OLED with 120Hz native/165Hz VRR, Dolby Vision, four 4K 120Hz HDMI inputs and webOS 26.",
+  "officialUrl": "https://www.lg.com/in/tv-soundbars/oled-evo/oled55c6pla/",
+  "specs": [
+   {
+    "label": "Screen size",
+    "value": "55 inch"
+   },
+   {
+    "label": "Panel",
+    "value": "4K OLED"
+   },
+   {
+    "label": "Resolution",
+    "value": "3840 x 2160"
+   },
+   {
+    "label": "Refresh rate",
+    "value": "120Hz native (VRR up to 165Hz)"
+   },
+   {
+    "label": "HDR formats",
+    "value": "Dolby Vision, HDR10, HLG"
+   },
+   {
+    "label": "Audio output",
+    "value": "40W, 2.2ch, Dolby Atmos"
+   },
+   {
+    "label": "Smart platform",
+    "value": "webOS 26 (AirPlay, Google Cast)"
+   },
+   {
+    "label": "HDMI ports",
+    "value": "4 (4K 120Hz, eARC, VRR, ALLM)"
+   },
+   {
+    "label": "Processor",
+    "value": "Alpha 11 AI Processor 4K Gen3"
+   },
+   {
+    "label": "Gaming",
+    "value": "G-Sync and FreeSync compatible, HGiG"
+   }
+  ],
+  "strengths": [
+   "All four HDMI inputs support 4K 120Hz, VRR and ALLM",
+   "Supports Dolby Vision, including Dolby Vision gaming",
+   "40W 2.2-channel audio with Dolby Atmos"
+  ],
+  "considerations": [
+   "MRP is about 2.75 times the Samsung M80H's listed price",
+   "USB ports are USB 2.0 only"
+  ]
+ },
+ {
+  "slug": "sony-bravia-7-ii-55",
+  "category": "Smart TVs",
+  "brand": "Sony",
+  "name": "BRAVIA 7 II 55\" RGB Mini LED",
+  "launched": "2026-05-28",
+  "priceInr": 359900,
+  "priceNote": "Launch MRP",
+  "summary": "A premium 55-inch 4K RGB Mini LED Google TV with 4K 120fps over HDMI 2.1, Dolby Vision, IMAX Enhanced, Atmos and DTS:X.",
+  "officialUrl": "https://www.fonearena.com/blog/483751/sony-bravia-7-ii-price-india-features.html",
+  "sourceName": "FoneArena launch report",
+  "specs": [
+   {
+    "label": "Screen size",
+    "value": "55 inch"
+   },
+   {
+    "label": "Panel",
+    "value": "True RGB Mini LED"
+   },
+   {
+    "label": "Resolution",
+    "value": "4K"
+   },
+   {
+    "label": "Refresh rate",
+    "value": "120Hz (4K 120fps via HDMI 2.1)"
+   },
+   {
+    "label": "HDR formats",
+    "value": "Dolby Vision, HDR10, HLG, IMAX Enhanced"
+   },
+   {
+    "label": "Audio output",
+    "value": "Dolby Atmos, DTS:X"
+   },
+   {
+    "label": "Smart platform",
+    "value": "Google TV (Chromecast, AirPlay 2)"
+   },
+   {
+    "label": "Processor",
+    "value": "Cognitive Processor XR"
+   },
+   {
+    "label": "Gaming",
+    "value": "VRR, ALLM, Dolby Vision Gaming"
+   }
+  ],
+  "strengths": [
+   "Widest HDR support in this group, including IMAX Enhanced",
+   "RGB Mini LED backlight with separate control of red, green and blue LEDs",
+   "Both Dolby Atmos and DTS:X are listed"
+  ],
+  "considerations": [
+   "Highest MRP in this group",
+   "Speaker wattage and HDMI port count are not in the available source"
+  ]
+ }
+]

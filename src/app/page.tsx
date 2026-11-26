@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { Cpu, Smartphone, Laptop, Headphones, Watch, House, Gamepad2, Camera, Sparkles, Tag, Play } from 'lucide-react'
 import { Picture, Shelf } from '../components/cards'
+import { NewLaunches } from '../components/new-launches'
 import { Structured } from '../components/structured'
 import { find, list } from '../lib/content'
 import { href, money } from '../lib/model'
@@ -15,8 +16,8 @@ export default function Home(){
  <section className="deal-hero">
   <div className="deal-hero-copy">
    <p className="deal-kicker"><Tag size={18} aria-hidden="true"/> VibeDeals</p>
-   <h1>Find your next <em>tech deal.</em></h1>
-   <p>Explore tech picks by budget, compare products, and check the details before you shop.</p>
+   <h1>Spot the deal. <em>Live the vibe.</em></h1>
+   <p>Everyday finds and big-ticket buys, from gadgets to home, fashion and travel. Compare, check the details, then shop with confidence.</p>
    <div className="deal-links">
     <Link className="deal-primary" href="/deals/">Browse all deals</Link>
     <Link href="/deals/?price=999#directory">Under ₹999</Link>
@@ -28,6 +29,7 @@ export default function Home(){
    {featured.price!==undefined&&<p className="price">{money(featured.price,featured.currency)} <small>Illustrative price</small></p>}</div>
   </Link>}
  </section>
+ <NewLaunches id="launches-home" limit={10}/>
  <Shelf title="Featured deals" items={[0,4,12,24].flatMap(i=>deals[i]??[]).filter(entry=>entry.id!==featured?.id)} more="/deals/"/>
  <Shelf title="Deals under ₹999" items={deals.filter(e=>e.currency==='INR'&&e.price!==undefined&&e.price<=999).slice(0,4)} more="/deals/?price=999#directory"/>
  {lead&&<section className="front-grid" aria-label="Featured stories">

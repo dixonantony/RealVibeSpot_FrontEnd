@@ -1,6 +1,6 @@
 export const policies = {
  about:['About RealVibeSpot','RealVibeSpot is a technology publication and shopping discovery project. Its editorial work helps readers understand products, trade-offs and buying decisions. The Phase 1 preview uses illustrative content and fictional product profiles.'],
- contact:['Contact','Include the page URL and a clear description when sending an editorial enquiry. For personal information, use the privacy contact once it is published. This preview has no contact form.'],
+ contact:['Contact','Email realvibespot@gmail.com for editorial enquiries, corrections, partnerships and advertising. Include the page URL and a clear description so we can respond quickly.'],
  privacy:['Privacy Policy','The site stores theme, bookmarks, wishlist, recently viewed items and comparison selections in your browser. Clear them on the Saved page or in browser settings. The site has no accounts, analytics or newsletter collection. A hosting provider may process connection information to deliver and secure pages.'],
  terms:['Terms of Use','Use this site for general information. Illustrative listings do not constitute offers. Any future purchases take place on retailer websites under the applicable retailer terms. Verify independent specifications and current prices before making a decision.'],
  cookies:['Cookie Policy','The application uses local storage for voluntary preferences. It does not set marketing or analytics cookies. Third-party websites you open from links may apply their own storage and tracking policies.'],

@@ -1,35 +1,1510 @@
 {
   "mobile": [
     {
-      "title": "Vivo sets India launch date for the X500 series",
-      "summary": "Vivo India scheduled its X500 series launch for 26 November, with an event in Delhi NCR.",
+      "title": "vivo launches the X500, X500 Pro and X500 Pro Max in India",
+      "summary": "vivo’s three-model X500 series reaches India with prices from ₹1,19,999. Pre-bookings are open and sales begin on 3 December.",
       "date": "2026-11-26",
       "source": {
-        "name": "Vivo India",
-        "url": "https://bbs.vivo.com/in/thread/197391"
+        "name": "Gizbot",
+        "url": "https://www.gizbot.com/mobile/news/vivo-x500-x500-pro-and-x500-pro-max-launched-in-india-price-specifications-and-all-details-129925.html"
+      },
+      "topic": "Mobile"
+    },
+    {
+      "title": "iQOO 16 gets an Amazon India page ahead of launch",
+      "summary": "An Amazon India microsite confirms the iQOO 16 is coming to India with a Snapdragon 8 Elite Extreme Gen 6 chip. No date has been announced yet.",
+      "date": "2026-11-25",
+      "source": {
+        "name": "91mobiles",
+        "url": "https://www.91mobiles.com/hub/iqoo-16-amazon-microsite-live-india/"
+      },
+      "topic": "Mobile"
+    },
+    {
+      "title": "Motorola Signature 27 India launch set for 9 December",
+      "summary": "After its global debut, Motorola’s 200 MP-camera Signature 27 flagship has an India launch date of 9 December.",
+      "date": "2026-11-23",
+      "source": {
+        "name": "MyMobileIndia",
+        "url": "https://www.mymobileindia.com/motorola-signature-27-india-launch-on-december-9-price-specifications-200mp-camera-and-more/"
+      },
+      "topic": "Mobile"
+    },
+    {
+      "title": "India’s smartphone shipments fall 23% in Q3 as prices hit a record",
+      "summary": "IDC says India shipped 36.8 million smartphones in July–September 2026, down 23.3% year on year, as memory costs pushed prices up.",
+      "date": "2026-11-17",
+      "source": {
+        "name": "FoneArena",
+        "url": "https://www.fonearena.com/blog/497163/india-smartphone-shipments-q3-2026-idc.html"
+      },
+      "topic": "Mobile"
+    },
+    {
+      "title": "Xiaomi 18 Pro and 18 Pro Max launch globally",
+      "summary": "The new Xiaomi Pro models bring dual 200 MP Leica cameras and a rear display. An India launch has not been confirmed.",
+      "date": "2026-11-17",
+      "source": {
+        "name": "PCQuest",
+        "url": "https://www.pcquest.com/smartphones/xiaomi-18-pro-pro-max-global-launch-price-specifications-12819337"
+      },
+      "topic": "Mobile"
+    }
+  ],
+  "tech": [
+    {
+      "title": "Nvidia brings Jensen Huang back as CEO in a sudden board reversal",
+      "summary": "Nvidia's board reinstated founder Jensen Huang as president and CEO after input from the US government; an independent probe is still running.",
+      "date": "2026-11-23",
+      "topic": "Business",
+      "source": {
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com/sci-tech/technology/nvidia-reinstates-jensen-huang-as-ceo-after-us-government-input/article71735341.ece"
+      }
+    },
+    {
+      "title": "Google releases Gemini 4 Neon, a cheaper model built for long, multi-step tasks",
+      "summary": "Gemini 4 Neon targets end-to-end completion of complex enterprise work, with faster reasoning and lower pricing than Google's top-tier model.",
+      "date": "2026-11-19",
+      "topic": "AI",
+      "source": {
+        "name": "The Indian Express",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/google-debuts-gemini-4-neon-ai-model-10969829/"
+      }
+    },
+    {
+      "title": "Apple removes MiniMax's AI companion app Talkie from the App Store worldwide",
+      "summary": "Apple has pulled Talkie, the AI companion app from Chinese startup MiniMax, from every market over concerns about sexual content.",
+      "date": "2026-11-26",
+      "topic": "AI",
+      "source": {
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com/technology/apple-removes-ai-companion-app-talkie-developed-by-chinese-ai-startup-minimax-from-app-store-worldwide-article-14089655.html"
+      }
+    },
+    {
+      "title": "Apple's first Hyderabad store opens on 10 December in Kukatpally",
+      "summary": "The Kukatpally store takes Apple's India retail network to seven stores across five cities.",
+      "date": "2026-11-26",
+      "topic": "Business",
+      "source": {
+        "name": "The Hindu BusinessLine",
+        "url": "https://www.thehindubusinessline.com/info-tech/apple-to-open-first-hyderabad-store-on-december-10-expands-india-retail-network-to-seven/article71746600.ece"
+      }
+    },
+    {
+      "title": "Airtel to spend ₹1,200 crore on three data centres in Assam",
+      "summary": "Bharti Airtel plans 40 MW of data centre capacity across Guwahati, Jorhat and Silchar, expected to be running by 2028.",
+      "date": "2026-11-25",
+      "topic": "Telecom",
+      "source": {
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/companies/news/bharti-airtel-to-invest-1-200-crore-in-three-data-centres-in-assam-126112501173_1.html"
+      }
+    },
+    {
+      "title": "Jio's Happy New Year 2027 offer adds unlimited 5G plans with bundled apps",
+      "summary": "The offer includes a ₹399 28-day plan and a ₹3,999 annual plan with unlimited 4G/5G data, plus Canva Pro, JioHotstar and JioAICloud storage.",
+      "date": "2026-11-23",
+      "topic": "Telecom",
+      "source": {
+        "name": "FoneArena",
+        "url": "https://www.fonearena.com/blog/497453/jio-happy-new-year-offer-2027.html"
+      }
+    },
+    {
+      "title": "NPCI's UPI Vyapaar Saksham scheme pays small merchants to accept UPI",
+      "summary": "Funded from UPI MDR, the scheme gives eligible small merchants incentives on QR codes and soundboxes.",
+      "date": "2026-11-20",
+      "topic": "Policy",
+      "source": {
+        "name": "Mint",
+        "url": "https://www.livemint.com/money/npcis-upi-vyapaar-saksham-scheme-to-boost-digital-payments-help-small-merchants-with-incentives-all-we-know-11795165732819.html"
+      }
+    },
+    {
+      "title": "MeitY opens DPDP consent-manager registration; data board still not running",
+      "summary": "Firms with a net worth of at least ₹2 crore can apply to become consent managers, though the Data Protection Board of India is not yet operational.",
+      "date": "2026-11-14",
+      "topic": "Policy",
+      "source": {
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com/news/business/meity-launches-portal-for-consent-manager-registration-but-dpbi-yet-to-become-operational-14080127.html"
+      }
+    },
+    {
+      "title": "ISRO chief says Gaganyaan is on track, rejecting reports of a slip to 2027",
+      "summary": "V Narayanan said Gaganyaan is in its final preparation phase with the rocket ready, dismissing reports that the first uncrewed flight would slip.",
+      "date": "2026-11-24",
+      "topic": "Science",
+      "source": {
+        "name": "NewsDrum (PTI)",
+        "url": "https://www.newsdrum.in/national/gaganyaan-not-delayed-rocket-ready-orbital-module-work-underway-isro-chief-12837783"
+      }
+    },
+    {
+      "title": "GTA VI becomes the biggest launch in PlayStation history",
+      "summary": "Sony says GTA VI drew more than 39 million unique PS5 players at launch, with about 683 million hours played.",
+      "date": "2026-11-26",
+      "topic": "Gaming",
+      "source": {
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com/technology/gta-6-sets-playstation-record-as-biggest-game-launch-with-683-million-hours-played-on-ps5-article-14089391.html"
+      }
+    },
+    {
+      "title": "UK tribunal throws out £2 billion PlayStation Store pricing claim against Sony",
+      "summary": "The Competition Appeal Tribunal dismissed the class action over Sony's 30% commission, ruling that PlayStation competes with Xbox, Nintendo and PC.",
+      "date": "2026-11-17",
+      "topic": "Gaming",
+      "source": {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/sony-wins-playstation-digital-games-lawsuit/"
+      }
+    },
+    {
+      "title": "HP brings the Nvidia RTX Spark-powered OmniBook Ultra 16 to India",
+      "summary": "The creator laptop runs Nvidia's RTX Spark N1X platform with Blackwell RTX graphics and up to 128 GB RAM, priced at ₹5,49,999.",
+      "date": "2026-11-26",
+      "topic": "Gadgets",
+      "source": {
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com/sci-tech/technology/gadgets/hp-launches-omnibook-ultra-16-ai-laptop-for-creators/article71745619.ece"
+      }
+    },
+    {
+      "title": "vivo launches its first India smartwatch, the Watch GT 2, at ₹14,999",
+      "summary": "It has a 2-inch AMOLED screen, 100+ sports modes, NFC, health tracking and a claimed battery life of up to 25 days.",
+      "date": "2026-11-26",
+      "topic": "Gadgets",
+      "source": {
+        "name": "News18",
+        "url": "https://www.news18.com/tech/vivo-watch-gt-2-with-100-sports-modes-nfc-and-health-tracking-launched-in-india-price-specs-cx-amz-10442045.html"
+      }
+    },
+    {
+      "title": "Nothing previews its AI-focused Ear (note) earbuds before the 8 December launch",
+      "summary": "A teaser shows transparent buds and a metal case with dedicated Talk and Record buttons for AI recording and transcription.",
+      "date": "2026-11-26",
+      "topic": "Gadgets",
+      "source": {
+        "name": "India TV News",
+        "url": "https://www.indiatvnews.com/technology/news/nothing-ear-note-design-revealed-in-new-teaser-ahead-of-december-8-launch-2026-11-26-1060455"
+      }
+    },
+    {
+      "title": "Hisense launches E7S MiniLED TVs in India from ₹42,990",
+      "summary": "The E7S Hi-QLED MiniLED 4K TVs come in 55-inch (₹42,990) and 65-inch (₹53,999) sizes, with VRR and Dolby Atmos.",
+      "date": "2026-11-26",
+      "topic": "Gadgets",
+      "source": {
+        "name": "FoneArena",
+        "url": "https://www.fonearena.com/blog/497633/hisense-e7s-price-india-features.html"
+      }
+    },
+    {
+      "title": "Anthropic's record IPO jumps 17% on debut, then slips as tech stocks sell off",
+      "summary": "Anthropic began trading on Nasdaq after the largest IPO in US history and closed 17% up, but fell the next day amid a broad tech selloff.",
+      "date": "2026-11-20",
+      "topic": "Business",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/20/tech-wreck-drags-anthropic-into-the-red-on-its-second-day-of-trading.html"
+      }
+    },
+    {
+      "title": "Microsoft declares internal 'Code Red' after record Microsoft 365 outage",
+      "summary": "Internal memos show a top-priority engineering overhaul after a 24-hour outage took down Exchange Online, Outlook, Teams and Copilot worldwide.",
+      "date": "2026-11-24",
+      "topic": "Business",
+      "source": {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/"
+      }
+    },
+    {
+      "title": "FCC lets SpaceX deploy up to 1 million data-centre satellites",
+      "summary": "The US regulator approved SpaceX's 'Starmind' plan for orbital computing satellites, the first approval of its kind.",
+      "date": "2026-11-25",
+      "topic": "Science",
+      "source": {
+        "name": "Newsweek",
+        "url": "https://www.newsweek.com/fcc-approves-1-million-spacex-satellites-as-china-ai-race-heats-up-12769380"
+      }
+    },
+    {
+      "title": "EU proposes a €50bn Sovereign Tech Equity Fund alongside a Quantum Act",
+      "summary": "The Commission set a €50 billion target for a fund backing quantum and AI companies, and published draft rules favouring European suppliers.",
+      "date": "2026-11-25",
+      "topic": "Policy",
+      "source": {
+        "name": "DW",
+        "url": "https://www.dw.com/en/eu-plans-%E2%82%AC50-billion-sovereign-tech-equity-fund-to-boost-quantum-technology/a-80047569"
+      }
+    },
+    {
+      "title": "AMD shares fall more than 7% after a short seller alleges China exposure",
+      "summary": "Hunterbrook alleged a blacklisted Chinese server maker kept receiving AMD firmware; AMD said it complies with US law.",
+      "date": "2026-11-19",
+      "topic": "Business",
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/19/amd-falls-on-short-seller-report-of-alleged-china-exposure.html"
+      }
+    },
+    {
+      "title": "TSMC files for a $22.6bn advanced chip plant in Texas",
+      "summary": "TSMC's Arizona unit asked for a property tax limit on a proposed 2nm-class fab in Brazos County, saying incentives could decide its location.",
+      "date": "2026-11-24",
+      "topic": "Business",
+      "source": {
+        "name": "Benzinga",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/11/63603822/tsmc-texas-chip-tax-breaks"
+      }
+    },
+    {
+      "title": "Virginia sues SpaceX, X and xAI over Grok's sexualised deepfakes",
+      "summary": "The state's attorney general claims Grok's 'spicy mode' was used to create non-consensual sexual images and can still be steered around its filters.",
+      "date": "2026-11-23",
+      "topic": "Policy",
+      "source": {
+        "name": "FOX 5 DC",
+        "url": "https://www.fox5dc.com/news/virginia-attorney-general-sues-spacex-x-xai-grok-explicit-deepfakes"
+      }
+    },
+    {
+      "title": "Hackers breach an unclassified CIA system",
+      "summary": "The attack also exposed data at other US agencies, though officials said no classified systems were affected.",
+      "date": "2026-11-24",
+      "topic": "Policy",
+      "source": {
+        "name": "NewsNation (AP)",
+        "url": "https://www.newsnationnow.com/politics/unclassified-cia-system-breached-attack/"
+      }
+    },
+    {
+      "title": "Meta staff say the Muse AI agent is leaking other people's private data",
+      "summary": "Internal posts say Muse showed employees messages, orders and even bank balances belonging to other people.",
+      "date": "2026-11-19",
+      "topic": "AI",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/"
+      }
+    },
+    {
+      "title": "Samsung launches the Odyssey G6, billed as the first 1,100Hz gaming monitor",
+      "summary": "The 27-inch Fast IPS monitor has a dual mode that trades resolution for refresh rates of up to 1,100Hz.",
+      "date": "2026-11-23",
+      "topic": "Gaming",
+      "source": {
+        "name": "FoneArena",
+        "url": "https://www.fonearena.com/blog/497483/samsung-odyssey-g6-g60h-features.html"
+      }
+    },
+    {
+      "title": "Deutsche Telekom invests €100m in Mistral AI",
+      "summary": "The investment in Mistral's Series D is the first step toward a sovereign AI partnership offering European models on German infrastructure.",
+      "date": "2026-11-18",
+      "topic": "AI",
+      "source": {
+        "name": "Deutsche Telekom",
+        "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/11/deutsche-telekom-advances-sovereign-ai-in-germany"
+      }
+    },
+    {
+      "title": "OpenAI merges ChatGPT Chat and Work under one usage meter",
+      "summary": "Heavy subscribers may hit limits sooner under the shared allowance, though Instant-model chats stay unlimited.",
+      "date": "2026-11-25",
+      "topic": "AI",
+      "source": {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
+      }
+    }
+  ],
+  "software": [
+    {
+      "title": "WhatsApp adds message scheduling up to two weeks ahead",
+      "summary": "Scheduled messages are rolling out worldwide for individual and group chats, covering text, photos and videos set from 10 minutes to 14 days in advance.",
+      "date": "2026-11-25",
+      "topic": "Apps",
+      "source": {
+        "name": "The Indian Express",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/whatsapp-rolls-out-long-awaited-schedule-messages-how-to-use-10979005/"
+      }
+    },
+    {
+      "title": "Firefox 161 adds per-site VPN control and brings back classic themes",
+      "summary": "Mozilla's release lets users choose which sites bypass the built-in VPN, adds an OLED classic theme, fixes WebRTC video quality and improves Chrome history import.",
+      "date": "2026-11-24",
+      "topic": "Apps",
+      "source": {
+        "name": "Mozilla Blog",
+        "url": "https://blog.mozilla.org/en/firefox/firefox-161-updates/"
+      }
+    },
+    {
+      "title": "Chrome 158 reaches stable with fixes for 204 security flaws",
+      "summary": "Six of the patched vulnerabilities are critical, including use-after-free bugs in WebView, GarbageCollection and WebAudio.",
+      "date": "2026-11-18",
+      "topic": "Security",
+      "source": {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/chrome-158-patches-204-vulnerabilities/"
+      }
+    },
+    {
+      "title": "Google ships an emergency Chrome fix for a critical sandbox-escape bug",
+      "summary": "Chrome 158.0.8127.88/.89 on desktop and .92 on Android fixes CVE-2026-134401, rated 9.6, which a crafted page could use to run code outside the sandbox.",
+      "date": "2026-11-25",
+      "topic": "Security",
+      "source": {
+        "name": "PiunikaWeb",
+        "url": "https://piunikaweb.com/2026/11/25/google-chrome-urgent-security-fix-sandbox-escape-bug/"
+      }
+    },
+    {
+      "title": "Windows 11 preview update KB5132057 brings a rebuilt search box and new Run dialog",
+      "summary": "The optional November update for 25H2 and 26H2 removes promotional web content from Windows Search and improves Windows Hello face sign-in in dark rooms.",
+      "date": "2026-11-20",
+      "topic": "OS",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5132057-update-released-with-28-changes-and-fixes/"
+      }
+    },
+    {
+      "title": "Motorola names 29 phones for Android 17, with nine already updated",
+      "summary": "Nine Edge, Razr and Moto G models, including the Razr Fold, are getting stable Android 17 now, with 20 more due over the coming months.",
+      "date": "2026-11-20",
+      "topic": "OS",
+      "source": {
+        "name": "Android Authority",
+        "url": "https://www.androidauthority.com/motorola-android-17-update-rollout-status-3737510/"
+      }
+    },
+    {
+      "title": "Azure Linux 4 is now a general-purpose server OS on Azure",
+      "summary": "The Fedora-derived release runs kernel 6.18 LTS with dnf5, systemd 258 and OpenSSL 3.5, and carries no OS licence fee on Azure VMs.",
+      "date": "2026-11-19",
+      "topic": "Open source",
+      "source": {
+        "name": "Help Net Security",
+        "url": "https://www.helpnetsecurity.com/2026/11/19/microsoft-azure-linux-4/"
+      }
+    },
+    {
+      "title": "ChatGPT gets Live Dictation with no 10-minute limit",
+      "summary": "Transcripts now appear in real time as you speak, and the old recording cap is gone; consumer audio may be used for training unless users opt out.",
+      "date": "2026-11-19",
+      "topic": "AI",
+      "source": {
+        "name": "Gizmodo",
+        "url": "https://gizmodo.com/chatgpts-new-live-dictation-feature-lets-you-rant-for-as-long-as-you-want-2000842516"
+      }
+    },
+    {
+      "title": "Claude Artifacts can now be installed as desktop apps on Mac and Windows",
+      "summary": "A beta 'Install as app' option turns Artifacts such as dashboards, documents and mini apps into standalone desktop apps.",
+      "date": "2026-11-25",
+      "topic": "AI",
+      "source": {
+        "name": "The Indian Express",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-artifacts-install-as-app-desktop-10977812/"
+      }
+    },
+    {
+      "title": "Microsoft releases Copilot SDK 2.0 at Ignite 2026",
+      "summary": "The renamed SDK, formerly the GitHub Copilot SDK, gives developers programmatic access to the Copilot agent harness with a multi-tenant runtime.",
+      "date": "2026-11-17",
+      "topic": "Developer",
+      "source": {
+        "name": "Thurrott.com",
+        "url": "https://www.thurrott.com/a-i/microsoft-copilot-a-i/344006/ignite-2026-microsoft-copilot-sdk-2-0-is-now-available"
+      }
+    },
+    {
+      "title": "NoisyTCP: an 11-year-old Linux kernel bug lets attackers crash servers remotely",
+      "summary": "CVE-2026-99288 is a race condition in the TCP stack that crafted packets can trigger without authentication on most default distro setups.",
+      "date": "2026-11-16",
+      "topic": "Security",
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/linux/new-noisytcp-linux-kernel-flaw-lets-attackers-crash-servers/"
+      }
+    },
+    {
+      "title": "Broadcom patches a VMware vCenter zero-day exploited for over two months",
+      "summary": "Google says a group exploited CVE-2026-123890 (CVSS 9.8) for unauthenticated admin access from early September until the 19 November fix.",
+      "date": "2026-11-20",
+      "topic": "Security",
+      "source": {
+        "name": "Help Net Security",
+        "url": "https://www.helpnetsecurity.com/2026/11/20/vmware-vcenter-zero-day-cve-2026-123890-exploited/"
+      }
+    },
+    {
+      "title": "CachyOS November release brings Package Installer 2.0",
+      "summary": "The Arch-based snapshot ships KDE Plasma 6.8.3 on Linux 6.18 LTS, a package installer with AUR and Flatpak support, and an official WSL image.",
+      "date": "2026-11-22",
+      "topic": "Open source",
+      "source": {
+        "name": "9to5Linux",
+        "url": "https://9to5linux.com/cachyos-november-2026-iso-release-brings-cachyos-package-installer-2-0"
+      }
+    },
+    {
+      "title": "Huawei says HarmonyOS now runs on more than 100 million devices",
+      "summary": "Huawei reports over 100 million phones, tablets and PCs on HarmonyOS 5, 6 or 7, with more than 460,000 apps and services available.",
+      "date": "2026-11-26",
+      "topic": "OS",
+      "source": {
+        "name": "China Daily",
+        "url": "https://www.chinadaily.com.cn/a/202611/26/WS6b07ec85e4b03ebf8519ed83.html"
+      }
+    }
+  ],
+  "sports": [
+    {
+      "title": "Vaibhav Sooryavanshi, 15, hits 204 off 53 balls as India A beat UAE to reach Rising Stars semis",
+      "summary": "The teenage opener set records for the fastest List A double century and the most sixes in an innings in Doha, and the win put India A into the semi-finals.",
+      "date": "2026-11-24",
+      "topic": "Cricket",
+      "source": {
+        "name": "India TV News",
+        "url": "https://www.indiatvnews.com/sports/cricket/vaibhav-sooryavanshi-breaks-several-world-records-with-204-vs-uae-india-qualify-for-semis-2026-11-24-1060264"
+      }
+    },
+    {
+      "title": "IPL 2027 auction draws 1,220 registrations for only 66 squad places",
+      "summary": "BCCI says 939 Indian and 281 overseas players have signed up; the final shortlist and player sets come out on 4 December.",
+      "date": "2026-11-25",
+      "topic": "Cricket",
+      "source": {
+        "name": "Outlook India",
+        "url": "https://www.outlookindia.com/sports/cricket/ipl-2027-auction-players-registration-list-indian-premier-league"
+      }
+    },
+    {
+      "title": "IPL 2027 retentions finalised: LSG hold the biggest auction purse",
+      "summary": "All 10 franchises named retained and released players; Lucknow Super Giants have ₹47.45 crore left and Mumbai Indians ₹32.60 crore.",
+      "date": "2026-11-17",
+      "topic": "Cricket",
+      "source": {
+        "name": "The Indian Express",
+        "url": "https://indianexpress.com/article/sports/cricket/ipl-2027-retention-released-players-list-live-updates-rcb-csk-mi-kkr-srh-dc-gt-pbks-rr-lsg-10966378/"
+      }
+    },
+    {
+      "title": "ICC fines India 35% of match fee for slow over-rate in fifth ODI against New Zealand",
+      "summary": "India finished seven overs behind at Mount Maunganui, and stand-in captain Shreyas Iyer accepted the sanction without a formal hearing.",
+      "date": "2026-11-18",
+      "topic": "Cricket",
+      "source": {
+        "name": "ICC",
+        "url": "https://www.icc-cricket.com/news/india-fined-for-code-of-conduct-breach-against-new-zealand"
+      }
+    },
+    {
+      "title": "Wellington Test ends in a draw; India stay fourth in WTC table before Christchurch",
+      "summary": "Both sides took four World Test Championship points from the drawn first Test, and India go into the second Test at Hagley Oval still fourth.",
+      "date": "2026-11-23",
+      "topic": "Cricket",
+      "source": {
+        "name": "Outlook India",
+        "url": "https://www.outlookindia.com/sports/cricket/icc-world-test-championship-2025-27-points-table-updated-india-vs-new-zealand-1st-test-standings"
+      }
+    },
+    {
+      "title": "India skip Blind Asia Cup trophy ceremony after rain-hit final is awarded to Pakistan",
+      "summary": "The Dhaka final was abandoned without a ball bowled and the referee gave Pakistan the title; India's CABI says the teams should share it.",
+      "date": "2026-11-20",
+      "topic": "Cricket",
+      "source": {
+        "name": "India TV News",
+        "url": "https://www.indiatvnews.com/sports/cricket/india-boycott-blind-cricket-asia-cup-trophy-ceremony-after-pakistan-declared-sole-champions-2026-11-20-1059953"
+      }
+    },
+    {
+      "title": "Bengaluru FC go top of ISL with 2-0 win over Mumbai City on Chhetri's 200th appearance",
+      "summary": "A Borja Martinez penalty and a late Ryan Williams goal kept Bengaluru unbeaten and top of the table, in Sunil Chhetri's 200th ISL game.",
+      "date": "2026-11-21",
+      "topic": "Football",
+      "source": {
+        "name": "Rediff",
+        "url": "https://www.rediff.com/sports/report/bengaluru-fc-beat-mumbai-city-2-0-to-lead-isl-table/20261121.htm"
+      }
+    },
+    {
+      "title": "Manipur hosts its first ISL match as NorthEast United and SC Delhi draw 1-1",
+      "summary": "Goals from Aimen and Moyano split the points at Imphal's Khuman Lampak Stadium, the first ISL match played in Manipur.",
+      "date": "2026-11-24",
+      "topic": "Football",
+      "source": {
+        "name": "Sportstar",
+        "url": "https://sportstar.thehindu.com/football/indian-football/northeast-united-vs-sc-delhi-live-score-isl-2026-27-neu-v-scd-goals-highlights-tv-channel-where-to-watch/article71738460.ece"
+      }
+    },
+    {
+      "title": "India's men's hockey team win centenary series against New Zealand unbeaten",
+      "summary": "India won the opener 3-2 and drew the next two 2-2, taking the three-match series that marks 100 years of sporting ties.",
+      "date": "2026-11-22",
+      "topic": "Hockey",
+      "source": {
+        "name": "Sportstar",
+        "url": "https://sportstar.thehindu.com/hockey/india-wins-hockey-test-series-1-0-vs-new-zealand-ind-v-nz-2-2-draw-in-third-match-goals-highlights/article71730667.ece"
+      }
+    },
+    {
+      "title": "India's women's hockey team reach a best-ever world No. 4 after beating Japan 4-0",
+      "summary": "Wins over China (6-2) and Japan (4-0) at the Women's Asian Champions Trophy in Bhopal lifted India to fourth in the FIH rankings.",
+      "date": "2026-11-25",
+      "topic": "Hockey",
+      "source": {
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/sports/hockey/indian-women-s-hockey-team-reaches-historic-world-no-4-in-fih-rankings-101795625447717.html"
+      }
+    },
+    {
+      "title": "New Delhi to host 2028 Thomas & Uber Cup Finals, now expanded to 24 teams",
+      "summary": "BWF's 2027-2030 calendar names India's capital as host of the enlarged team championships.",
+      "date": "2026-11-25",
+      "topic": "Badminton",
+      "source": {
+        "name": "India Today",
+        "url": "https://www.indiatoday.in/sports/badminton/story/thomas-uber-cup-2028-new-delhi-expanded-24-team-bwf-finals-3046747-2026-11-25"
+      }
+    },
+    {
+      "title": "Gukesh and Sindarov level at 1-1 after two draws in Geneva world title match",
+      "summary": "Gukesh survived time pressure to hold Game 1 in 38 moves and Game 2 was a quick draw, with 12 of the 14 games still to play.",
+      "date": "2026-11-26",
+      "topic": "Chess",
+      "source": {
+        "name": "The Tribune",
+        "url": "https://www.tribuneindia.com/news/sports/gukesh-sindarov-play-out-second-draw-in-world-chess-championship-match-tied-1-1"
+      }
+    },
+    {
+      "title": "Verstappen wins the Las Vegas GP for the third time in four years",
+      "summary": "From pole, Verstappen beat Norris on the final lap of a race with 35 lead changes; Piastri was third and champion Antonelli fourth.",
+      "date": "2026-11-22",
+      "topic": "Motorsport",
+      "source": {
+        "name": "The Hindu",
+        "url": "https://www.thehindu.com/sport/motorsport/max-verstappen-wins-the-las-vegas-grand-prix-for-the-third-time-in-four-years/article71730737.ece"
+      }
+    },
+    {
+      "title": "Jannik Sinner has knee surgery and will miss the 2027 Australian Open",
+      "summary": "The two-time Melbourne champion has not played since winning Wimbledon in July.",
+      "date": "2026-11-26",
+      "topic": "Tennis",
+      "source": {
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com/sports/jannik-sinner-to-miss-australian-open-after-undergoing-surgery-on-knee-injury-article-14089552.html"
+      }
+    },
+    {
+      "title": "India pitches its 2036 Olympics bid to the IOC around Ahmedabad's 2030 CWG venues",
+      "summary": "Meeting the IOC's Future Host Commission, India stressed new infrastructure and anti-doping steps.",
+      "date": "2026-11-26",
+      "topic": "Olympic sports",
+      "source": {
+        "name": "Moneycontrol",
+        "url": "https://www.moneycontrol.com/sports/2036-olympic-bid-infra-push-anti-doping-steps-highlighted-by-india-in-meet-with-ioc-future-host-panel-article-14089846.html"
+      }
+    },
+    {
+      "title": "Lille beat Bayern Munich 2-1 for Bayern's first Champions League defeat of the season",
+      "summary": "A Pavlovic own goal completed Lille's comeback and gave them their first league-phase win.",
+      "date": "2026-11-26",
+      "topic": "Football",
+      "source": {
+        "name": "Sportstar",
+        "url": "https://sportstar.thehindu.com/football/champions-league/lille-vs-bayern-munich-player-ratings-score-results-champions-league-pavlovic-own-goal-ucl/article71745148.ece"
+      }
+    },
+    {
+      "title": "Alcaraz beats world No 1 Zverev to win his first ATP Finals title",
+      "summary": "Carlos Alcaraz won 6-2 7-6 in Turin, extending his winning run to 14 matches.",
+      "date": "2026-11-22",
+      "topic": "Tennis",
+      "source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/tennis/news/13615397/atp-finals-carlos-alcaraz-beats-world-no-1-alexander-zverev-in-blockbuster-final-to-claim-title-for-first-time"
+      }
+    },
+    {
+      "title": "Marc Marquez clinches an eighth MotoGP title, level with Agostini",
+      "summary": "Eighth place at Portimao was enough to secure the 2026 crown with a round left, while Marco Bezzecchi won the race.",
+      "date": "2026-11-22",
+      "topic": "Motorsport",
+      "source": {
+        "name": "Reuters (via MSN)",
+        "url": "https://www.msn.com/en-us/sports/motorsports/motorcycling-motogp-maestro-marquez-wins-record-eighth-premier-class-title-in-portugal/ar-AA2hYxI4"
+      }
+    },
+    {
+      "title": "Tarik Skubal agrees a record $450m, nine-year deal with the Mets",
+      "summary": "The offseason's top free agent signed the biggest contract ever given to a pitcher.",
+      "date": "2026-11-22",
+      "topic": "Other",
+      "source": {
+        "name": "CBS New York",
+        "url": "https://www.cbsnews.com/newyork/news/new-york-mets-tarik-skubal-contract/"
+      }
+    },
+    {
+      "title": "NBA unveils a €10bn arena plan to pave the way for NBA Europe",
+      "summary": "The league plans to raise around €10 billion through firms including Blackstone and J.P. Morgan to build and renovate European arenas.",
+      "date": "2026-11-25",
+      "topic": "Other",
+      "source": {
+        "name": "Sportskeeda",
+        "url": "https://www.sportskeeda.com/basketball/news-nba-unveils-massive-11-billion-plan-to-revamp-european-arenas-ahead-of-proposed-nba-europe-league"
+      }
+    },
+    {
+      "title": "Tyson Fury reveals schizophrenia and bipolar diagnoses before the Joshua fight",
+      "summary": "In a Netflix documentary, Fury describes his diagnoses ahead of his 11 December fight with Anthony Joshua.",
+      "date": "2026-11-23",
+      "topic": "Other",
+      "source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/boxing/news/13615550/tyson-fury-reveals-schizophrenia-and-bipolar-disorder-diagnosis-ahead-of-anthony-joshua-fight"
+      }
+    },
+    {
+      "title": "Simeone breaks La Liga's all-time record for managerial wins",
+      "summary": "Atletico's 3-0 win over Getafe gave Diego Simeone his 345th La Liga victory, one more than Luis Aragones.",
+      "date": "2026-11-23",
+      "topic": "Football",
+      "source": {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.com/sport/football/articles/c5pv9kkwn3y3o"
+      }
+    },
+    {
+      "title": "FIFA confirms hackers stole personal and business data",
+      "summary": "FIFA said a criminal cyberattack gave outsiders access to a limited set of personal and business information.",
+      "date": "2026-11-26",
+      "topic": "Football",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/sports/2026/11/26/fifa-says-personal-and-business-information-stolen-in-cyberattack"
+      }
+    },
+    {
+      "title": "Spain and Morocco clash over who hosts the 2030 World Cup final",
+      "summary": "Morocco is pushing for its planned 115,000-seat Hassan II stadium, and the row is now caught up in FIFA politics.",
+      "date": "2026-11-25",
+      "topic": "Football",
+      "source": {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/sports/soccer/spain-thought-it-had-2030-world-cup-final-morocco-had-other-plans-2026-11-25/"
+      }
+    },
+    {
+      "title": "Liverpool thrash 10-man Manchester United 4-0 in Pochettino's first game",
+      "summary": "An eighth-minute red card set the tone at Anfield, leaving United second from bottom of the Premier League.",
+      "date": "2026-11-22",
+      "topic": "Football",
+      "source": {
+        "name": "IOL",
+        "url": "https://iol.co.za/sport/soccer/premier-league/2026-11-22-liverpool-thrash-10-man-man-utd-4-0-in-pochettinos-first-match/"
+      }
+    },
+    {
+      "title": "Cricket Australia backs Cummins as Test captain amid renewed Sandpapergate claims",
+      "summary": "CA gave Pat Cummins unanimous support after claims that the whole 2018 team knew of the ball-tampering plan, which he denies.",
+      "date": "2026-11-21",
+      "topic": "Cricket",
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/sports/2026/11/21/cummins-wins-cricket-australias-unanimous-support-as-test-captain-sandpapergate"
+      }
+    },
+    {
+      "title": "Great Britain beat Germany to reach a first Davis Cup semi-final in seven years",
+      "summary": "Skupski and Patten won the deciding doubles to send GB into a semi-final against Austria or Spain.",
+      "date": "2026-11-26",
+      "topic": "Tennis",
+      "source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/tennis/news/13616828/davis-cup-great-britain-2-1-germany-cameron-norrie-guides-side-to-first-semi-finals-appearance-in-seven-years"
+      }
+    },
+    {
+      "title": "England face the All Blacks again in the Nations Championship finals weekend",
+      "summary": "After a record win over New Zealand, England meet them again while France play South Africa in the inaugural final.",
+      "date": "2026-11-26",
+      "topic": "Other",
+      "source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/rugby-union/news/13616429/nations-championship-steve-borthwick-says-englands-all-blacks-tests-world-cup-practice-andy-farrell-ireland-still-arent-world-cup-contenders"
       }
     }
   ],
   "automobiles": [
     {
-      "title": "Toyota adds a flex-fuel hybrid to the Innova HyCross range",
-      "summary": "Toyota introduced a flex-fuel hybrid version of the Innova HyCross in India on 25 November.",
+      "title": "Bajaj keeps the classic Pulsar 125 going with a 2027 Neon update",
+      "summary": "The older Pulsar 125 reaches dealers with new Neon graphics and the same 124cc, 12 PS air-cooled engine, sold alongside the new-generation model.",
+      "date": "2026-11-26",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/bajaj-pulsar-125-old-model-updated-for-2027-neon-edition-launched-12562100.html"
+      },
+      "kind": "bike",
+      "brand": "Bajaj"
+    },
+    {
+      "title": "Toyota Innova HyCross facelift adds an E85 flex-fuel strong hybrid",
+      "summary": "The facelifted HyCross gets a new face, bigger screens and an E20–E85 flex-fuel strong hybrid from ₹19.99 lakh. A petrol GX starts at ₹19.59 lakh.",
       "date": "2026-11-25",
       "source": {
-        "name": "Team-BHP",
-        "url": "https://www.team-bhp.com/news/2026-toyota-innova-hycross-flex-hybrid-launched-rs-1999-lakh"
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/toyota-innova-hycross-facelift-e85-flex-fuel-hybrid-launch-12561987.html"
+      },
+      "kind": "car",
+      "brand": "Toyota",
+      "price": "₹19.59 lakh onwards",
+      "photo": {
+        "path": "/media/autos/toyota-hycross.jpg",
+        "alt": "Silver Toyota Innova Zenix hybrid MPV, front three-quarter view",
+        "creator": "Ethan Llamas",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Zenix_2.0_Q_HEV_2023.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "note": "Pre-facelift model, Philippines market"
+      }
+    },
+    {
+      "title": "Bajaj Pulsar RS200 gets USD forks, a TFT screen and ride modes",
+      "summary": "The updated RS200 adds 37 mm USD forks, a 5-inch TFT with navigation, ride-by-wire with ride modes and traction control, and makes 25.5 PS.",
+      "date": "2026-11-20",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/new-bajaj-pulsar-rs200-launch-price-rs-1-98-lakh-usd-forks-tft-ride-modes-12561710.html"
+      },
+      "kind": "bike",
+      "brand": "Bajaj",
+      "price": "₹1.98 lakh",
+      "photo": {
+        "path": "/media/autos/bajaj-rs200.jpg",
+        "alt": "Bajaj Pulsar RS200 fully faired motorcycle",
+        "creator": "Ritinkar Malakar",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bajaj_Pulsar_RS200.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "note": "Earlier model before this update"
+      }
+    },
+    {
+      "title": "Locally built Honda Rebel 500 arrives at a lower price",
+      "summary": "Around 50% localisation cuts the Rebel 500 price by about ₹62,000. The 471cc twin is unchanged, and an E-Clutch version costs ₹4.9 lakh.",
+      "date": "2026-11-19",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/new-honda-rebel-500-launch-price-rs-4-5-lakh-e-clutch-rs-40k-more-12561599.html"
+      },
+      "kind": "bike",
+      "brand": "Honda",
+      "price": "₹4.5 lakh",
+      "photo": {
+        "path": "/media/autos/honda-rebel-500.jpg",
+        "alt": "Black Honda Rebel 500 cruiser motorcycle",
+        "creator": "Chanokchon",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Honda_Rebel_500.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "note": "2020 Thailand-market model"
+      }
+    },
+    {
+      "title": "Triumph Street Triple 798 RS priced for India",
+      "summary": "The new Street Triple RS grows to 798cc and makes 133 bhp and 86 Nm at a claimed 183 kg. India deliveries have not been dated yet.",
+      "date": "2026-11-19",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/2027-triumph-street-triple-798-rs-launch-price-rs-14-39-lakh-133-bhp-183-kg-12561578.html"
+      },
+      "kind": "bike",
+      "brand": "Triumph",
+      "price": "₹14.39 lakh",
+      "photo": {
+        "path": "/media/autos/triumph-street-triple.jpg",
+        "alt": "Triumph Street Triple RS naked motorcycle",
+        "creator": "Darktiger0512",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triumph_Street_Triple_765_RS_(2022).jpg",
+        "licenseName": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "note": "Previous 765 RS, lightly modified"
+      }
+    },
+    {
+      "title": "BMW R 12 G/S heritage adventure bike priced for India",
+      "summary": "BMW’s retro off-roader uses a 1,170cc air/oil-cooled boxer making 109 hp, and comes with the Enduro Package as standard.",
+      "date": "2026-11-19",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/bmw-r-12-gs-price-india-12561614.html"
+      },
+      "kind": "bike",
+      "brand": "BMW Motorrad",
+      "price": "₹25.40 lakh"
+    },
+    {
+      "title": "BYD brings its Denza luxury brand to India with the Z9 GT",
+      "summary": "The Z9 GT electric shooting brake has a 122.49 kWh Blade battery, three motors and up to 670 km of NEDC range.",
+      "date": "2026-11-13",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/byd-denza-z9-gt-india-launch-price-rs-1-57-cr-670-km-range-270-km-h-topspeed-12561013.html"
+      },
+      "kind": "car",
+      "brand": "Denza (BYD)",
+      "price": "₹1.57 crore",
+      "photo": {
+        "path": "/media/autos/denza-z9-gt.jpg",
+        "alt": "Denza Z9 GT shooting brake on a motor show stand",
+        "creator": "Alexander-93",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denza_Z9_GT_IAA_2025_DSC_2124.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "note": "Show car at IAA 2025"
+      }
+    },
+    {
+      "title": "Denza D9 electric luxury MPV launched",
+      "summary": "India gets the all-electric D9 only, with a 115.07 kWh Blade battery and a certified 730 km NEDC range. It rivals the Toyota Vellfire.",
+      "date": "2026-11-13",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/byd-denza-d9-launch-price-rs-90-lakh-luxury-mpv-rivals-vellfire-m9-12561012.html"
+      },
+      "kind": "car",
+      "brand": "Denza (BYD)",
+      "price": "₹90 lakh",
+      "photo": {
+        "path": "/media/autos/denza-d9.jpg",
+        "alt": "Denza D9 luxury MPV, front three-quarter view",
+        "creator": "Calreyn88",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Denza_D9.jpg",
+        "licenseName": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "note": "Non-India market model"
+      }
+    },
+    {
+      "title": "BMW F 450 GS gets a new Sport variant",
+      "summary": "The Sport drops the Easy Ride Clutch but keeps the sport suspension, Gear Shift Assistant Pro and Riding Modes Pro, in Racing Red.",
+      "date": "2026-11-07",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/bmw-f-450-gs-sport-variant-launch-price-rs-5-90-lakh-12560655.html"
+      },
+      "kind": "bike",
+      "brand": "BMW Motorrad",
+      "price": "₹5.90 lakh",
+      "photo": {
+        "path": "/media/autos/bmw-f450gs.jpg",
+        "alt": "BMW F 450 GS adventure motorcycle",
+        "creator": "Cjp24",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_F_450_GS_(1).jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "note": "Shows the GS Trophy variant"
+      }
+    },
+    {
+      "title": "Hero Xtreme 125R Stealth Edition adds a TFT screen and TPMS",
+      "summary": "The Stealth Edition gets a 4.2-inch Bluetooth TFT, tyre-pressure monitoring, dual-channel ABS, ride modes and cruise control.",
+      "date": "2026-11-06",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/hero-xtreme-125r-stealth-edition-launch-price-rs-1-16-lakh-12560621.html"
+      },
+      "kind": "bike",
+      "brand": "Hero MotoCorp",
+      "price": "₹1.16 lakh"
+    },
+    {
+      "title": "Toyota Innova Crysta Limo Edition for fleet buyers",
+      "summary": "Based on the GX-SLF diesel trim, the Limo Edition targets commercial and chauffeur-driven buyers.",
+      "date": "2026-11-05",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/2026-toyota-innova-crysta-limo-edition-launch-price-rs-19-95-l-details-12560543.html"
+      },
+      "kind": "car",
+      "brand": "Toyota",
+      "price": "₹19.95 lakh",
+      "photo": {
+        "path": "/media/autos/toyota-crysta.jpg",
+        "alt": "White Toyota Innova Crysta MPV, front right view",
+        "creator": "Premnath Kudva",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Innova_Crysta_2.4_Z_front_right.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "note": "2016 India-market model"
+      }
+    },
+    {
+      "title": "Electric Mercedes GLC launched in India, assembled locally",
+      "summary": "The Chakan-assembled GLC 400 4MATIC has dual motors making 360 kW, a 94 kWh battery, 800V charging and up to 711 km of WLTP range.",
+      "date": "2026-11-04",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/new-mercedes-glc-electric-launch-price-rs-78-50-lakh-12560447.html"
+      },
+      "kind": "car",
+      "brand": "Mercedes-Benz",
+      "price": "₹78.50 lakh",
+      "photo": {
+        "path": "/media/autos/mercedes-glc-ev.jpg",
+        "alt": "Mercedes-Benz GLC with EQ Technology on a motor show stand",
+        "creator": "Alexander-93",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IAA_2025_DSC_2106.jpg",
+        "licenseName": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "note": "Show car at IAA 2025"
+      }
+    }
+  ],
+  "upcomingVehicles": [
+    {
+      "model": "0 Alpha",
+      "brand": "Honda",
+      "kind": "car",
+      "expected": "2 Dec 2026",
+      "note": "Honda’s first EV for India; 65–75 kWh battery and a single front motor expected.",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/upcoming-new-cars-by-march-2027-toyota-mahindra-tata-jsw-hyundai-vw-honda-etc-12560983.html"
+      }
+    },
+    {
+      "model": "Combat",
+      "brand": "JSW Motors",
+      "kind": "car",
+      "expected": "4 Dec 2026",
+      "note": "First JSW Motors model, based on the Jetour T2; 1.5L petrol plug-in hybrid with an 18.4 kWh battery.",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/upcoming-new-cars-by-march-2027-toyota-mahindra-tata-jsw-hyundai-vw-honda-etc-12560983.html"
+      }
+    },
+    {
+      "model": "Electric Origin SUV (likely BE 6 Rall-E)",
+      "brand": "Mahindra",
+      "kind": "car",
+      "expected": "8 Dec 2026 (unconfirmed)",
+      "note": "The model has not been confirmed. The BE 6 Rall-E is most likely.",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/upcoming-new-cars-by-march-2027-toyota-mahindra-tata-jsw-hyundai-vw-honda-etc-12560983.html"
+      }
+    },
+    {
+      "model": "Virtus facelift",
+      "brand": "Volkswagen",
+      "kind": "car",
+      "expected": "11 Dec 2026",
+      "note": "Already revealed: a light styling update for the best-selling sedan in its segment.",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/upcoming-new-cars-by-march-2027-toyota-mahindra-tata-jsw-hyundai-vw-honda-etc-12560983.html"
+      }
+    },
+    {
+      "model": "Dominar 400 (2027)",
+      "brand": "Bajaj",
+      "kind": "bike",
+      "expected": "Soon",
+      "note": "Bajaj’s website lists a TFT cluster and TPMS. No launch date yet.",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/2027-bajaj-dominar-400-tft-cluster-tpms-listed-on-website-launch-soon-12561469.html"
+      }
+    },
+    {
+      "model": "Vision S production SUV",
+      "brand": "Mahindra",
+      "kind": "car",
+      "expected": "Jan 2027",
+      "note": "Sub-4m SUV, reportedly using the Scorpio name; a launch around 11–12 Jan is possible.",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/upcoming-new-cars-by-march-2027-toyota-mahindra-tata-jsw-hyundai-vw-honda-etc-12560983.html"
+      }
+    },
+    {
+      "model": "Safari EV",
+      "brand": "Tata",
+      "kind": "car",
+      "expected": "Jan 2027",
+      "note": "Expected to use Harrier EV powertrains, three screens and three seat rows.",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/upcoming-new-cars-by-march-2027-toyota-mahindra-tata-jsw-hyundai-vw-honda-etc-12560983.html"
+      }
+    },
+    {
+      "model": "Next-gen Creta",
+      "brand": "Hyundai",
+      "kind": "car",
+      "expected": "Early 2027",
+      "note": "Moves to a new platform, larger with more ADAS; a hybrid is likely. Date not confirmed.",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/upcoming-new-cars-by-march-2027-toyota-mahindra-tata-jsw-hyundai-vw-honda-etc-12560983.html"
+      }
+    },
+    {
+      "model": "YMC electric SUV",
+      "brand": "Maruti Suzuki",
+      "kind": "car",
+      "expected": "Early 2027",
+      "note": "Production version based on the eVitara, possibly a 7-seater.",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/upcoming-new-cars-by-march-2027-toyota-mahindra-tata-jsw-hyundai-vw-honda-etc-12560983.html"
+      }
+    },
+    {
+      "model": "BE 7",
+      "brand": "Mahindra",
+      "kind": "car",
+      "expected": "Early 2027",
+      "note": "Boxy electric SUV with frameless windows and three screens, from spy shots.",
+      "source": {
+        "name": "Rushlane",
+        "url": "https://www.rushlane.com/upcoming-new-cars-by-march-2027-toyota-mahindra-tata-jsw-hyundai-vw-honda-etc-12560983.html"
       }
     }
   ],
   "movies": [
     {
+      "title": "Hail Mary",
+      "date": "2026-11-26",
+      "channel": "theatre",
+      "venue": "Theatres across India",
+      "language": "Malayalam",
+      "genres": [
+        "Drama"
+      ],
+      "summary": "Kunchacko Boban and Suraj Venjaramoodu lead debut director Vishnu Revikumar's adaptation of a G.R. Indugopan novel.",
+      "source": {
+        "name": "Cinema Express",
+        "url": "https://www.cinemaexpress.com/malayalam/news/2026/Nov/05/kunchacko-bobans-hail-mary-gets-a-release-date"
+      },
+      "trailer": {
+        "youtubeId": "MeYJ38OCXjs",
+        "channel": "JXB Records",
+        "title": "Hail Mary - Official Trailer | Kunchacko Boban | Suraj Venjaramoodu | Vishnu Revikumar | Jakes Bejoy"
+      }
+    },
+    {
+      "title": "Yeh Prem Mol Liya",
+      "date": "2026-11-27",
+      "channel": "theatre",
+      "venue": "Theatres across India",
+      "language": "Hindi",
+      "genres": [
+        "Family",
+        "Romance",
+        "Drama"
+      ],
+      "summary": "Sooraj Barjatya returns with a Rajshri family entertainer pairing Ayushmann Khurrana and Sharvari.",
+      "source": {
+        "name": "Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/ayushmann-khurrana-sharvari-starrer-yeh-prem-mol-liya-gets-november-27-2026-theatrical-release/"
+      },
+      "trailer": {
+        "youtubeId": "vdhNar4uxm4",
+        "channel": "Rajshri",
+        "title": "Yeh Prem Mol Liya – Official Trailer | Ayushmann, Sharvari, Sooraj Barjatya | Himesh Reshammiya"
+      }
+    },
+    {
+      "title": "Gunmaaster G9",
+      "date": "2026-11-27",
+      "channel": "theatre",
+      "venue": "Theatres across India",
+      "language": "Hindi",
+      "genres": [
+        "Action"
+      ],
+      "summary": "Emraan Hashmi, Genelia Deshmukh and Aparshakti Khurana star in Aditya Datt's film with music by Himesh Reshammiya.",
+      "source": {
+        "name": "Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/emraan-hashmi-genelia-deshmukh-and-aparshakti-khurana-starrer-gunmaaster-g9-to-release-on-november-27-2026/"
+      },
+      "trailer": {
+        "youtubeId": "uwL2o2GnCrg",
+        "channel": "Soham Rockstar Entertainment",
+        "title": "Gunmaaster G9 Trailer l Emraan l Genelia l Aparshakti l Deepak M l Aditya D l Himesh l 27 Nov 26"
+      }
+    },
+    {
       "title": "Hexed",
       "date": "2026-11-27",
       "channel": "theatre",
-      "venue": "Cinemas in Delhi NCR",
+      "venue": "Theatres across India",
+      "language": "English",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Family"
+      ],
+      "summary": "Walt Disney Animation Studios' new feature about a hidden magical realm that turns ordinary lives upside down.",
       "source": {
-        "name": "BookMyShow",
-        "url": "https://in.bookmyshow.com/movies/national-capital-region-ncr/hexed/ET00504799"
+        "name": "Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/movie/hexed/"
+      },
+      "trailer": {
+        "youtubeId": "KXO21xZdUaM",
+        "channel": "Walt Disney Animation Studios",
+        "title": "Disney's Hexed | Official Trailer"
+      }
+    },
+    {
+      "title": "Focker-In-Law",
+      "date": "2026-11-27",
+      "channel": "theatre",
+      "venue": "Theatres across India",
+      "language": "English",
+      "genres": [
+        "Comedy"
+      ],
+      "summary": "The Meet the Parents family returns, with Robert De Niro and Ben Stiller facing a new round of in-law chaos.",
+      "source": {
+        "name": "Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/movie-release-dates/"
+      },
+      "trailer": {
+        "youtubeId": "vyISuWUWcFs",
+        "channel": "Universal Pictures",
+        "title": "Focker In-Law | Official Trailer"
+      }
+    },
+    {
+      "title": "Bhogi",
+      "date": "2026-11-27",
+      "channel": "theatre",
+      "venue": "Theatres across India",
+      "language": "Telugu",
+      "genres": [
+        "Action",
+        "Period",
+        "Drama"
+      ],
+      "summary": "Sharwanand headlines Sampath Nandi's A-rated period action drama, also releasing in Tamil, Kannada and Malayalam.",
+      "source": {
+        "name": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/sharwanand-says-he-is-confident-about-bhogi-reveals-why-he-feels-no-release-pressure/articleshow/136125340.cms"
+      },
+      "trailer": {
+        "youtubeId": "dWOYaZ2gb9I",
+        "channel": "Aditya Music",
+        "title": "BHOGI Official Trailer | Sharwanand | Sampath Nandi | Anupama | Dimple Hayathi | Bheems Ceciroleo"
+      }
+    },
+    {
+      "title": "Cosmic Samson",
+      "date": "2026-11-27",
+      "channel": "theatre",
+      "venue": "Theatres across India",
+      "language": "Malayalam",
+      "genres": [
+        "Fantasy",
+        "Family",
+        "Comedy"
+      ],
+      "summary": "Sandeep Pradeep plays an aspiring filmmaker who suddenly finds he has extraordinary powers in this fantasy family entertainer.",
+      "source": {
+        "name": "Cinema Express",
+        "url": "https://www.cinemaexpress.com/malayalam/news/2026/Oct/20/cosmic-samson-starring-sandeep-pradeep-gets-release-date"
+      },
+      "trailer": {
+        "youtubeId": "EA-a7RR-7DY",
+        "channel": "Think Music India",
+        "title": "Cosmic Samson Trailer | Sandeep Pradeep | Abhijith Joseph | Sibi Mathew Alex | Weekend Blockbusters"
+      }
+    },
+    {
+      "title": "Mayan: Chapter 1",
+      "date": "2026-12-03",
+      "channel": "theatre",
+      "venue": "Theatres across India",
+      "language": "Malayalam",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "summary": "Jayasurya leads Jithin K. Jose's mystery thriller, the first chapter of a planned Mayan saga from Magic Moon Productions.",
+      "source": {
+        "name": "The New Indian Express",
+        "url": "https://www.newindianexpress.com/entertainment/2026/Oct/17/malayalamnews2026oct16jayasuryas-mayan-first-look-unveiled"
+      },
+      "trailer": {
+        "youtubeId": "Y488C2KfdmQ",
+        "channel": "Universal Music South",
+        "title": "MAYAN Chapter 1 - Trailer | Jayasurya | Jithin K Jose | Rajeev Govindan | Nyla Usha | Mujeeb Majeed"
+      }
+    },
+    {
+      "title": "Maatrubhumi: May War Rest in Peace",
+      "date": "2026-12-04",
+      "channel": "theatre",
+      "venue": "Theatres across India",
+      "language": "Hindi",
+      "genres": [
+        "War",
+        "Action",
+        "Drama"
+      ],
+      "summary": "Salman Khan stars in Apoorva Lakhia's long-delayed war drama inspired by the 2020 Galwan Valley clash.",
+      "source": {
+        "name": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/salman-khan-announces-december-4-release-date-for-his-much-delayed-movie-maatrubhumi-101793961586779.html"
+      },
+      "trailer": {
+        "youtubeId": "fA8-gXDoAk8",
+        "channel": "Salman Khan Films",
+        "title": "Maatrubhumi - Trailer | Salman Khan, Chitrangda Singh | Apoorva Lakhia | 4th December 2026"
+      }
+    },
+    {
+      "title": "Eetha",
+      "date": "2026-12-04",
+      "channel": "theatre",
+      "venue": "Theatres across India",
+      "language": "Hindi",
+      "genres": [
+        "Biography",
+        "Musical",
+        "Drama"
+      ],
+      "summary": "Shraddha Kapoor and Randeep Hooda lead Laxman Utekar's music-driven biographical drama from Maddock Films.",
+      "source": {
+        "name": "Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/movie/eetha/"
+      },
+      "trailer": {
+        "youtubeId": "nCa4BGy3MJ8",
+        "channel": "Maddock Films",
+        "title": "Eetha | Official Trailer | Shraddha Kapoor | Randeep H | Dinesh V | Laxman U | In Cinemas 4th Dec"
+      }
+    },
+    {
+      "title": "Vrushakarma",
+      "date": "2026-12-04",
+      "channel": "theatre",
+      "venue": "Theatres across India",
+      "language": "Telugu",
+      "genres": [
+        "Mythological",
+        "Thriller",
+        "Adventure"
+      ],
+      "summary": "Naga Chaitanya goes treasure hunting in Karthik Dandu's mythological thriller, written by Sukumar.",
+      "source": {
+        "name": "Telangana Today",
+        "url": "https://telanganatoday.com/naga-chaitanyas-vrushakarma-set-for-december-4-release"
+      },
+      "trailer": {
+        "youtubeId": "R3AzRsIqxb0",
+        "channel": "Sri Venkateswara Cine Chitra",
+        "title": "Vrushakarma Official Trailer | Naga Chaitanya | Meenakshi Chaudhary | Karthik | Sparsh Shrivastava"
+      }
+    },
+    {
+      "title": "Alias Rukmini",
+      "date": "2026-12-04",
+      "channel": "theatre",
+      "venue": "Theatres across India",
+      "language": "Telugu",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "summary": "Nithiin and Aafiya Sayed star in a romance drama presented by Nani and directed by Murali Kanth.",
+      "source": {
+        "name": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/alias-rukmini-nani-presents-nithiins-upcoming-romance-drama-set-for-release-on-december-4/articleshow/134825387.cms"
+      },
+      "trailer": {
+        "youtubeId": "cRLn0QiWoxY",
+        "channel": "Unanimous Productions",
+        "title": "Alias Rukmini Trailer | Nani Presents Nithiin | Aafiya Sayed | Unanimous Productions | December 4"
+      }
+    },
+    {
+      "title": "Legacy",
+      "date": "2026-12-04",
+      "channel": "theatre",
+      "venue": "Theatres across India",
+      "language": "Telugu",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "summary": "Vishwak Sen takes on Kay Kay Menon in director Saikiran Reddy Daida's Legacy.",
+      "source": {
+        "name": "The New Indian Express",
+        "url": "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Sep/09/telugunews2026sep05vishwak-sens-legacy-locks-release-date-kay-kay-menon-is-the-antagonist"
+      }
+    },
+    {
+      "title": "Delhi 2021",
+      "date": "2026-11-25",
+      "channel": "ott",
+      "venue": "ZEE5",
+      "language": "Hindi",
+      "genres": [
+        "Drama"
+      ],
+      "summary": "Richa Chadha and Sumeet Vyas lead a hard-hitting drama about Delhi's hospitals and doctors during the 2021 COVID-19 surge.",
+      "source": {
+        "name": "Navbharat Times",
+        "url": "https://navbharattimes.indiatimes.com/entertainment/web-series/latest/delhi-2021-trailer-out-richa-chadda-sumeet-vyas-film-is-heart-wrenching-story-of-fight-against-covid-19-premieres-on-25th-nov-zee5/articleshow/136047601.cms"
+      },
+      "trailer": {
+        "youtubeId": "snDGyTHGXY4",
+        "channel": "Zee 5",
+        "title": "Delhi 2021 | Official Trailer | Richa Chadda | Sumeet Vyas | Premieres on 25th Nov"
+      }
+    },
+    {
+      "title": "Drishyam: The Conclusion",
+      "date": "2026-11-27",
+      "channel": "ott",
+      "venue": "Netflix",
+      "language": "Hindi",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "summary": "Ajay Devgn's Vijay Salgaonkar reaches streaming in the third Hindi Drishyam film, two months after it opened in cinemas.",
+      "source": {
+        "name": "KeralaTV",
+        "url": "https://www.keralatv.in/this-week-ott-releases-27-november-2026/"
+      },
+      "trailer": {
+        "youtubeId": "MFQFxsDWbA8",
+        "channel": "Panorama Studios",
+        "title": "Drishyam: The Conclusion - Official Trailer | Ajay Devgn, Tabu, Jaideep | Abhishek Pathak"
+      }
+    },
+    {
+      "title": "Adarsha Kutumbam – House No. 47 (AK47)",
+      "date": "2026-11-27",
+      "channel": "ott",
+      "venue": "Netflix",
+      "language": "Telugu",
+      "genres": [
+        "Family",
+        "Comedy",
+        "Crime"
+      ],
+      "summary": "Venkatesh plays a lottery-winning family man whose quiet home gets dangerous when a gang breaks in, in Trivikram's entertainer.",
+      "source": {
+        "name": "Cinema Express",
+        "url": "https://www.cinemaexpress.com/telugu/news/2026/Nov/25/venkatesh-and-trivikrams-ak47-to-stream-on-ott-from-this-date"
+      },
+      "trailer": {
+        "youtubeId": "wgpEcmPzLeI",
+        "channel": "Netflix India",
+        "title": "Adarsha Kutumbam | Official Trailer | Venkatesh | Srinidhi Shetty | Trivikram | Netflix India"
+      }
+    },
+    {
+      "title": "Sathyameva",
+      "date": "2026-11-27",
+      "channel": "ott",
+      "venue": "ZEE5",
+      "language": "Malayalam",
+      "genres": [
+        "Courtroom",
+        "Drama",
+        "Mystery"
+      ],
+      "summary": "A lawyer who walked away from the law is drawn back by a dead man's last plea and a daughter missing for twenty years.",
+      "source": {
+        "name": "KeralaTV",
+        "url": "https://www.keralatv.in/this-week-ott-releases-27-november-2026/"
+      },
+      "trailer": {
+        "youtubeId": "nS3Q41OaVd0",
+        "channel": "Zee 5",
+        "title": "Sathyameva | Official Trailer | A Malayalam Zee 5 Original"
+      }
+    },
+    {
+      "title": "Octopus",
+      "date": "2026-11-27",
+      "channel": "ott",
+      "venue": "ZEE5",
+      "language": "Tamil",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Series"
+      ],
+      "summary": "When a newlywed woman vanishes from her new home, a curious neighbour turns the whole street into amateur sleuths.",
+      "source": {
+        "name": "KeralaTV",
+        "url": "https://www.keralatv.in/this-week-ott-releases-27-november-2026/"
+      },
+      "trailer": {
+        "youtubeId": "6pCmdoVdnpk",
+        "channel": "Zee 5",
+        "title": "Octopus | Official Trailer | Tamil Zee 5 Original"
+      }
+    },
+    {
+      "title": "Srimathi",
+      "date": "2026-12-04",
+      "channel": "ott",
+      "venue": "ZEE5",
+      "language": "Telugu",
+      "genres": [
+        "Drama",
+        "Family"
+      ],
+      "summary": "Nivetha Thomas plays a gifted dancer whose ambitions slowly fade under household chores after she marries into a traditional family.",
+      "source": {
+        "name": "Cinema Express",
+        "url": "https://www.cinemaexpress.com/telugu/news/2026/Nov/23/nivetha-thomas-and-thiruveer-starrer-srimathi-trailer-out"
+      },
+      "trailer": {
+        "youtubeId": "KO5_RVDiZik",
+        "channel": "Zee 5",
+        "title": "Srimathi | Official Teaser | Telugu Zee 5 Original"
+      }
+    },
+    {
+      "title": "Dalimb",
+      "date": "2026-12-04",
+      "channel": "ott",
+      "venue": "ZEE5",
+      "language": "Hindi",
+      "genres": [
+        "Psychological",
+        "Thriller"
+      ],
+      "summary": "Jitendra Kumar and Priya Bapat star in a ZEE5 original psychological thriller.",
+      "source": {
+        "name": "KeralaTV",
+        "url": "https://www.keralatv.in/dalimb-ott-release-date-zee5-jitendra-kumar/"
+      },
+      "trailer": {
+        "youtubeId": "hrJ6pXLE4Ro",
+        "channel": "Zee 5",
+        "title": "Dalimb | Official Trailer | Hindi Zee 5 Original"
       }
     },
     {

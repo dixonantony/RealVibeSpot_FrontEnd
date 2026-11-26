@@ -1,3 +1,3 @@
 export const dynamic='force-static'
 import type { MetadataRoute } from 'next'
-export default function manifest():MetadataRoute.Manifest{return {name:'RealVibeSpot',short_name:'RealVibeSpot',description:'Technology, product intelligence and shopping discovery',start_url:'/',display:'standalone',background_color:'#FAF9F6',theme_color:'#07513D'}}
+export default function manifest():MetadataRoute.Manifest{return {name:'RealVibeSpot',short_name:'RealVibeSpot',description:'Technology, product intelligence and shopping discovery',start_url:'/',display:'standalone',background_color:'#faf7f5',theme_color:'#3a155a',icons:[{src:'/icons/icon-192.png',sizes:'192x192',type:'image/png'},{src:'/icons/icon-512.png',sizes:'512x512',type:'image/png'}]}}
