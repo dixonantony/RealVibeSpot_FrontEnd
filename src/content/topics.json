@@ -1,0 +1,182 @@
+[
+  [
+    "The quiet revolution inside your next computer",
+    "Artificial Intelligence",
+    "chip",
+    "Local AI can keep some computing on your device. Memory, battery life and offline access depend on the model and the application."
+  ],
+  [
+    "Why foldables are finding their shape",
+    "Smartphones",
+    "fold",
+    "The hinge, outer display and app continuity determine how a foldable feels in everyday life."
+  ],
+  [
+    "How headphones make the world quieter",
+    "Audio",
+    "audio",
+    "Active noise cancellation uses microphones and a speaker signal to reduce some predictable noise."
+  ],
+  [
+    "What an EV battery rating tells you",
+    "Automotive",
+    "chip",
+    "Battery capacity, power output and usable range describe different aspects of an electric car."
+  ],
+  [
+    "How chips are made",
+    "Science",
+    "chip",
+    "Semiconductor fabrication builds circuits in layers using precisely aligned patterns."
+  ],
+  [
+    "A better way to read wearable data",
+    "Wearables",
+    "watch",
+    "Wearables estimate trends using sensor readings and software. Conditions matter when comparing results."
+  ],
+  [
+    "Small computers, useful trade-offs",
+    "Computers",
+    "laptop",
+    "Mini PCs suit compact desks where a laptop screen and battery would go unused."
+  ],
+  [
+    "What makes a smart home reliable",
+    "Smart Home",
+    "desk",
+    "Reliable automations depend on networking, power and where routines are stored."
+  ],
+  [
+    "The ergonomics of handheld gaming",
+    "Gaming",
+    "laptop",
+    "Handheld consoles put input, screen and power constraints in one device."
+  ],
+  [
+    "Understanding the new Wi-Fi alphabet",
+    "Emerging Technology",
+    "chip",
+    "Wireless standards describe capabilities clients and routers negotiate together."
+  ],
+  [
+    "Why tablet proportions matter",
+    "Tablets",
+    "fold",
+    "Aspect ratio affects reading, drawing and side-by-side apps in different ways."
+  ],
+  [
+    "What makes a camera useful after dark",
+    "Cameras",
+    "desk",
+    "Sensor size, lens aperture and exposure time can each change low-light results."
+  ],
+  [
+    "The hidden costs of a charging standard",
+    "Business",
+    "chip",
+    "Compatibility affects which cables and adapters households keep buying."
+  ],
+  [
+    "A calmer desk starts with the layout",
+    "Lifestyle",
+    "desk",
+    "A desk layout determines what you reach for, what you see and how often you move."
+  ],
+  [
+    "Why e-paper looks different",
+    "Tablets",
+    "fold",
+    "Reflective displays use ambient light, which changes reading across environments."
+  ],
+  [
+    "What brightness numbers leave out",
+    "Smartphones",
+    "fold",
+    "Peak brightness describes a short or localized condition on many displays."
+  ],
+  [
+    "What repairability looks like in practice",
+    "Computers",
+    "laptop",
+    "Screws, connectors and spare parts affect how long hardware stays useful."
+  ],
+  [
+    "Why tiny speakers need careful placement",
+    "Audio",
+    "audio",
+    "Walls and furniture close to a speaker can change the sound you hear."
+  ],
+  [
+    "The difference between an AI model and an app",
+    "Artificial Intelligence",
+    "chip",
+    "A model makes predictions while the application chooses inputs, tools and presentation."
+  ],
+  [
+    "How home sensors talk to each other",
+    "Smart Home",
+    "desk",
+    "A low-power sensor can use a bridge to reach the wider network."
+  ],
+  [
+    "Why camera stabilization has limits",
+    "Cameras",
+    "desk",
+    "Stabilization compensates for camera movement within hardware and software constraints."
+  ],
+  [
+    "Planning a road trip around charging",
+    "Automotive",
+    "chip",
+    "Charging time depends on the vehicle, station and battery conditions."
+  ],
+  [
+    "How haptic feedback changes controls",
+    "Gaming",
+    "laptop",
+    "Vibration can communicate surface changes, button presses and other events."
+  ],
+  [
+    "When a fitness watch needs GPS",
+    "Wearables",
+    "watch",
+    "Position readings help estimate route and pace and can vary around buildings."
+  ],
+  [
+    "The case for task lighting",
+    "Lifestyle",
+    "desk",
+    "A lamp positioned near the work can make reading or fine work more comfortable."
+  ],
+  [
+    "What makes standby power worth measuring",
+    "Science",
+    "chip",
+    "Devices can draw power while idle, particularly if networking stays active."
+  ],
+  [
+    "How subscriptions change gadget ownership",
+    "Business",
+    "laptop",
+    "Remote access and stored features can depend on a provider keeping services running."
+  ],
+  [
+    "How spatial interfaces use depth",
+    "Emerging Technology",
+    "fold",
+    "Depth cues can layer information around the viewer."
+  ],
+  [
+    "How to spot a useful specification",
+    "Computers",
+    "laptop",
+    "A specification is most useful when it describes a constraint affecting your work."
+  ],
+  [
+    "What good connectivity looks like away from home",
+    "Smartphones",
+    "fold",
+    "Device bands, service plans and local networks shape connectivity while travelling."
+  ]
+]

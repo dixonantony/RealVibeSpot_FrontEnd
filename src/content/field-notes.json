@@ -1,0 +1,122 @@
+[
+  [
+    "The practical test",
+    "Run one task with the network turned off. Check which features still respond, then compare battery use and output on the same task with online processing enabled."
+  ],
+  [
+    "The hinge changes the routine",
+    "Try using navigation, messages and the camera without opening the phone. Unfold it halfway through the task and see whether the application keeps your place."
+  ],
+  [
+    "Fit changes the result",
+    "Compare performance with a steady background sound and then with nearby conversation. Glasses and loose ear tips can change the seal and affect what you hear."
+  ],
+  [
+    "Separate capacity from charging",
+    "Check usable capacity and the charging curve. A peak charging rate tells you little about how long a short stop takes when the battery is already half full."
+  ],
+  [
+    "From wafer to package",
+    "A processor still needs to be tested, separated from the wafer and packaged. At purchase time, look at whole-system power and cooling because they can limit sustained work."
+  ],
+  [
+    "Read the trend",
+    "Compare several sessions under similar conditions. A steady change across sessions can tell you more about your routine than the difference between two individual readings."
+  ],
+  [
+    "Make a port map",
+    "List displays, external storage and wired accessories first. Confirm which combinations work at the required resolution and speed before deciding how many ports are enough."
+  ],
+  [
+    "Test the fallback",
+    "Disconnect the internet connection and see whether lighting schedules, switches and sensors still work. Then reconnect and check that schedules resume without manual setup."
+  ],
+  [
+    "Try a heavier game",
+    "A crowded control layout may feel comfortable in a short menu session and awkward under continuous input. Try both shoulder controls and check heat around the grip."
+  ],
+  [
+    "Check both ends",
+    "A router may advertise a band or channel width your devices cannot use. Test a sustained transfer from the rooms where you actually work before replacing equipment."
+  ],
+  [
+    "Match the canvas to the work",
+    "Test a full page of text, a landscape video and two apps side by side. Those tasks put different demands on how wide and tall the usable screen area feels."
+  ],
+  [
+    "Include a moving subject",
+    "A camera can make a static scene look clean with a longer exposure. Add a person walking through the scene to see whether the settings still produce a useful image."
+  ],
+  [
+    "Look for the profile",
+    "A shared connector does not guarantee the same charging behavior. Check the device, power source and cable for the power levels required in your setup."
+  ],
+  [
+    "Start from reach",
+    "Place the tools you use each hour within comfortable reach. Follow with lighting and cable routing so opening a drawer or moving a keyboard stays easy."
+  ],
+  [
+    "Try a page turn",
+    "Read outdoors and then indoors under a lamp. Compare how quickly the screen clears old marks when you turn a page or scroll through a document."
+  ],
+  [
+    "Ask for sustained brightness",
+    "Look for the measurement conditions behind a peak claim. Reading outside for ten minutes puts different demands on a screen than highlighting one part of a short video."
+  ],
+  [
+    "Look up the repair first",
+    "Find instructions for replacing the part you expect to wear out. Check whether the part is available, whether the repair needs proprietary tools and whether calibration is required."
+  ],
+  [
+    "Move the speaker",
+    "Listen from your normal position, then move the speaker away from the wall. Try the same clip at ordinary volume before compensating with equalization."
+  ],
+  [
+    "Inspect the application",
+    "The same model can appear in apps with different permissions and retention settings. Check what the application can read and which data is sent to tools or services."
+  ],
+  [
+    "Trace the route",
+    "Identify the bridge and the controller in your setup. Check what happens when either is offline, and whether restoring power reconnects the sensors automatically."
+  ],
+  [
+    "Use three clips",
+    "Compare a static shot, a slow pan and a walking clip in the same light. Stabilization may crop the image or behave differently under larger movements."
+  ],
+  [
+    "Build in a fallback",
+    "Record a compatible second stop for a busy or inaccessible station. Plan around range at motorway speeds and the weather expected for the journey."
+  ],
+  [
+    "Play without sound",
+    "Turn audio off and try a task with the vibration settings you normally use. Check which feedback remains intelligible and whether each effect can be turned down."
+  ],
+  [
+    "Inspect the route",
+    "Compare open street segments and sections near tall buildings. Check for jumps when your watch first starts recording and after it regains a clear view."
+  ],
+  [
+    "Check reflected glare",
+    "Tilt your display through its usual angles and place a task lamp outside the brightest reflection. Keep the lamp close enough to light your work without shining in your eyes."
+  ],
+  [
+    "Measure over time",
+    "Log consumption over an evening with the usual network settings enabled. An average across several wake and sleep cycles is more useful than reading the meter once."
+  ],
+  [
+    "Review the exit terms",
+    "Check which controls need a subscription, whether exports are available and how long a downloaded copy remains usable once the plan ends."
+  ],
+  [
+    "Try the interface seated",
+    "Check if important controls stay legible when the viewpoint changes. Look for alternatives to reaching, moving your head repeatedly or keeping your arms raised."
+  ],
+  [
+    "Define the bottleneck",
+    "Write down a task, the result you need and the constraint that slows it down. A representative measurement is easier to compare when the task and conditions are the same."
+  ],
+  [
+    "Check coverage and plan limits",
+    "Compare the phone's regional band support with your operator. Verify roaming, tethering and hotspot restrictions before relying on a single connection while travelling."
+  ]
+]

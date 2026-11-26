@@ -1,0 +1,2 @@
+import Link from 'next/link'
+export default function NotFound(){return <div className="page-intro"><h1>Page not found</h1><p>Browse the homepage or search the edition.</p><div className="actions"><Link href="/">Home</Link><Link href="/search/">Search</Link></div></div>}

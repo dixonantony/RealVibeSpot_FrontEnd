@@ -1,0 +1,5 @@
+# Content model
+
+The central Zod model validates IDs, slugs, section, title, summary, dates, language, author, status, verification, source URLs, asset identifiers, review criteria and optional SEO metadata. Optional numeric and specification fields represent missing values explicitly through omission. Routes and relations are validated together at build time.
+
+Article, review, product, comparison, deals, store, collection, guide, categories and video share the entry envelope. Supporting types cover author, specifications, score, methodology, price history, community examples, affiliate links, media, disclosures and corrections. Price currency supports INR, USD and EUR. The sample price filter uses INR. The types for future integrations still need domain-specific validation before accepting upstream data.

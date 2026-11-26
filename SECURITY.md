@@ -1,0 +1,5 @@
+# Security
+
+Cloudflare reads `public/_headers` from the export. Headers restrict scripts and assets to the site origin, prohibit framing and objects, and disable unused device capabilities. Inline script and style are allowed for the Next.js static payload and theme bootstrap. This reduces CSP's defense against a future markup injection bug. React escapes editorial text, and the application has no raw HTML renderer for content. Source links must be HTTPS. User query parameters select or filter existing records. Browser storage holds only public item URLs and preferences.
+
+Treat configured operator data as public. Keep credentials outside build output and use environment secrets only for CI deployment tooling if deployment is explicitly enabled. Run `npm.cmd audit` when dependencies change. Before adding a content writer, require authenticated identities, least-privilege author roles, separated approval, moderation, rate limits and input size limits. Restrict GitHub access and enable repository secret scanning where available.

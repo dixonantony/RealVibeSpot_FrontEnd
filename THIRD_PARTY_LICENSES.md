@@ -1,0 +1,3 @@
+# Third-party licenses
+
+Dependencies and versions are pinned by `package-lock.json`. Installed packages carry their own license files. Next.js, React, Tailwind CSS and Zod are MIT-licensed. Lucide distributes its own icon artwork under ISC and includes upstream Feather material under MIT. Inter, Manrope and Source Serif 4 are distributed via Fontsource under SIL Open Font License 1.1. See the corresponding installed package license files for copyright notices and redistribution terms.

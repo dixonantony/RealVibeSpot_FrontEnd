@@ -1,0 +1,46 @@
+{
+  "mobile": [
+    {
+      "title": "Vivo sets India launch date for the X500 series",
+      "summary": "Vivo India scheduled its X500 series launch for 26 November, with an event in Delhi NCR.",
+      "date": "2026-11-26",
+      "source": {
+        "name": "Vivo India",
+        "url": "https://bbs.vivo.com/in/thread/197391"
+      }
+    }
+  ],
+  "automobiles": [
+    {
+      "title": "Toyota adds a flex-fuel hybrid to the Innova HyCross range",
+      "summary": "Toyota introduced a flex-fuel hybrid version of the Innova HyCross in India on 25 November.",
+      "date": "2026-11-25",
+      "source": {
+        "name": "Team-BHP",
+        "url": "https://www.team-bhp.com/news/2026-toyota-innova-hycross-flex-hybrid-launched-rs-1999-lakh"
+      }
+    }
+  ],
+  "movies": [
+    {
+      "title": "Hexed",
+      "date": "2026-11-27",
+      "channel": "theatre",
+      "venue": "Cinemas in Delhi NCR",
+      "source": {
+        "name": "BookMyShow",
+        "url": "https://in.bookmyshow.com/movies/national-capital-region-ncr/hexed/ET00504799"
+      }
+    },
+    {
+      "title": "The Hunchback, Soul of Paris",
+      "date": "2026-11-27",
+      "channel": "ott",
+      "venue": "Netflix",
+      "source": {
+        "name": "Netflix Tudum",
+        "url": "https://www.netflix.com/tudum/articles/new-on-netflix"
+      }
+    }
+  ]
+}
